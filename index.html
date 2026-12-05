@@ -342,7 +342,9 @@ body.coin-gauche .coin{right:calc(100vw - 176px)}
 .d-remplace .l-agents .note::after{content:'réécrit par le prompt 04';font-size:11px}
 .d-remplace .bloc11 > .l-tout:first-of-type{outline:2px solid var(--orange);outline-offset:-2px}
 .d-remplace .bloc11 > .l-tout:first-of-type .note::after{content:'+ vos trois lignes';font-size:11px;color:var(--orange)}
-/* Étape 7, pas 7, et étape 9 : le dossier fait à la main, mon_harnais/ et son AGENTS.md. */
+/* plus_petit_harnais : la racine et ses seuls fichiers, avant les sous-dossiers. */
+.d-seuls .ligne.sous:not(.l-tout),.d-seuls .arche{display:none}
+/* Le dossier fait à la main, mon_harnais/ et son AGENTS.md : plus utilisé depuis que le prompt 01 écrit le premier fichier. */
 .d-monagents .ligne.sous:not(.l-agents),.d-monagents .arche,.d-monagents .l-agents .note,.d-monagents .l-agents .mem{display:none}
 .d-monagents .ligne{animation:pose .6s ease .3s both}
 .cadre.pose .dossier.d-monagents{margin-top:2px;padding-block:10px;line-height:1.6}
@@ -1523,10 +1525,10 @@ body.compteur .coin .tete span:last-child{opacity:1}
         <div class="rang14 ag"><span class="pc14">outils</span><span class="pc14">actions</span><span class="pc14">permissions</span><span class="qui14">viennent de l'agent installé</span></div>
       </div>
     </div>
-    <svg id="kit10" class="kit10" viewBox="0 0 480 118" role="img" aria-label="Les prompts du kit : quatre fichiers numérotés et un cinquième réservé à Claude Code, puis la fenêtre où l'agent demande la permission d'écrire">
+    <svg id="kit10" class="kit10" viewBox="0 0 480 118" role="img" aria-label="Les prompts du kit : quatre fichiers numérotés et le troisième, à part, réservé à Claude Code, puis la fenêtre où l'agent demande la permission d'écrire">
       <g class="pile10"><text class="lab7" x="10" y="14">Les prompts du kit</text>
-        <g transform="translate(20,26)"><g class="f10 un" style="--i:0"><path class="feuille10" d="M0,0 h32 l14,14 v52 h-46 z"/><text class="n10" x="5" y="60">01</text></g></g><g transform="translate(50,31)"><g class="f10 un" style="--i:1"><path class="feuille10" d="M0,0 h32 l14,14 v52 h-46 z"/><text class="n10" x="5" y="60">02</text></g></g><g transform="translate(80,36)"><g class="f10" style="--i:2"><path class="feuille10" d="M0,0 h32 l14,14 v52 h-46 z"/><text class="n10" x="5" y="60">03</text></g></g><g transform="translate(110,41)"><g class="f10" style="--i:3"><path class="feuille10" d="M0,0 h32 l14,14 v52 h-46 z"/><text class="n10" x="5" y="60">04</text></g></g><g transform="translate(190,36)"><g class="f10" style="--i:5"><path class="feuille10" d="M0,0 h32 l14,14 v52 h-46 z"/><text class="n10" x="5" y="60">05</text></g></g>
-        <text class="sous8" x="246" y="68">prompt 05,</text><text class="sous8" x="246" y="86">Claude Code</text></g>
+        <g transform="translate(20,26)"><g class="f10" style="--i:0"><path class="feuille10" d="M0,0 h32 l14,14 v52 h-46 z"/><text class="n10" x="5" y="60">01</text></g></g><g transform="translate(50,31)"><g class="f10" style="--i:1"><path class="feuille10" d="M0,0 h32 l14,14 v52 h-46 z"/><text class="n10" x="5" y="60">02</text></g></g><g transform="translate(80,36)"><g class="f10 un" style="--i:2"><path class="feuille10" d="M0,0 h32 l14,14 v52 h-46 z"/><text class="n10" x="5" y="60">04</text></g></g><g transform="translate(110,41)"><g class="f10 un" style="--i:3"><path class="feuille10" d="M0,0 h32 l14,14 v52 h-46 z"/><text class="n10" x="5" y="60">05</text></g></g><g transform="translate(190,36)"><g class="f10" style="--i:5"><path class="feuille10" d="M0,0 h32 l14,14 v52 h-46 z"/><text class="n10" x="5" y="60">03</text></g></g>
+        <text class="sous8" x="246" y="68">prompt 03,</text><text class="sous8" x="246" y="86">Claude Code</text></g>
       <g class="perm10"><rect class="trait8 fond8" x="10" y="14" width="300" height="96" rx="4"/><path class="trait8" d="M10,36 h300"/><circle cx="24" cy="25" r="2.5"/><circle cx="34" cy="25" r="2.5"/><text class="lab7" x="50" y="29">l'agent</text>
         <text class="q10" x="30" y="64">écrire dans mon_harnais ?</text>
         <rect class="trait8" x="30" y="76" width="64" height="24" rx="12"/><text class="b10" x="62" y="93" text-anchor="middle">oui</text>
@@ -1549,10 +1551,10 @@ body.compteur .coin .tete span:last-child{opacity:1}
   <svg viewBox="150 30 720 440" role="img" aria-label="Un cheval gravé dont les pièces du harnais se colorent à chaque étape faite">
     <defs><clipPath id="r2"><rect x="150" y="32" width="720" height="438"/></clipPath></defs>
     <image clip-path="url(#r2)" href="medias/cheval_planche_4.png" x="0" y="0" width="1000" height="483"/>
-    <!-- Une pièce par case « À vous », dans l'ordre des étapes 8, 10, 11, 12, 13 et 14 -->
+    <!-- Une pièce par case « À vous » cochée : brancher_moteur, plus_petit_harnais, porte_dossier, six_dossiers, skill, journal -->
     <path class="piece" data-cle="brancher_moteur" pathLength="1" stroke-width="7" d="M283,48 L250,130 M285,95 L222,118 M282,64 L243,62 M251,79 L272,84 L269,101 L249,96 Z"/>
     <path class="piece plein" data-cle="six_dossiers" d="M433,110 L471,104 L481,117 L464,131 L459,149 L422,146 L427,127 Z"/>
-    <path class="piece" data-cle="identite_persona" pathLength="1" stroke-width="9" d="M507,118 L489,193 L486,230"/>
+    <path class="piece" data-cle="plus_petit_harnais" pathLength="1" stroke-width="9" d="M507,118 L489,193 L486,230"/>
     <path class="piece" data-cle="porte_dossier" pathLength="1" stroke-width="9" d="M446,110 L334,183 M420,142 L358,195"/>
     <path class="piece" data-cle="skill" pathLength="1" stroke-width="6" d="M483,117 L533,119 C560,118 580,108 600,107 C630,106 655,112 673,123 L697,138"/>
     <path class="piece" data-cle="journal" pathLength="1" stroke-width="13" d="M333,208 C350,214 368,219 385,221 L433,224 L490,229 L600,253 L700,267 L802,282"/>
@@ -1573,17 +1575,16 @@ const ID = ref => { const [c, k] = ref.split('.'); return `${N(c)}.${k}`; };
 const parCle = table => Object.fromEntries(Object.entries(table).map(([ref, v]) => [/^0\./.test(ref) ? ref : ID(ref), v]));
 
 // Ce que la page enchaîne : toutes les étapes du montage. En haut, sur la gravure, jusqu'à trois_formats.
-const HAUT = window.MONTAGE.filter(e => e.n < N('plus_petit_harnais')).map(e => ({n: e.n}));
-const BAS = window.MONTAGE.filter(e => e.n >= N('plus_petit_harnais')).map(e => ({n: e.n}));
+const HAUT = window.MONTAGE.filter(e => e.n <= N('trois_formats')).map(e => ({n: e.n}));
+const BAS = window.MONTAGE.filter(e => e.n > N('trois_formats')).map(e => ({n: e.n}));
 
 // Ce que chaque pas allume. La scène ne dépend que du pas en cours.
 // À l'étape 6, le cheval garde le harnais sarcelle de la fin de l'étape 5, sous l'étiquette.
 const H6 = 'long trait sangles cinq oeilteal tous etiq', J6 = H6 + ' recul mur';
 // À l'étape 10, les trois supports de Leonard restent rangés en petit ; S10 est le dossier une fois nommé.
 const K10 = 'K photo note encre legendes', D10 = K10 + ' petit dix', S10 = D10 + ' noms6 icones sous';
-// À l'étape 11, le dossier garde ses six sous-dossiers, repliés pour tenir au-dessus du cheval du coin ;
-// les deux fichiers s'y ajoutent au pas 3.
-const D11 = 'O dix noms6 icones', E11 = D11 + ' onze';
+// À plus_petit_harnais, le dossier n'a pas encore de sous-dossiers ; IDENTITE.md et PERSONA.md s'y ajoutent au pas 5.
+const D8 = 'O seuls', E8 = D8 + ' onze';
 // À l'étape 12, il garde ses pictogrammes et ses filets ; CLAUDE.md n'y prend sa ligne qu'au pas 10.
 const D12 = 'douze icones agents', T12 = D12 + ' tout besoin';
 // À l'étape 13, les trois lignes « au besoin » laissent la place à la skill, dépliée sous 4.automatisations/.
@@ -1607,13 +1608,13 @@ const SCENES = parCle({
   'trois_formats.1': 'depart kit', 'trois_formats.2': 'depart formats',
   'trois_formats.3': 'depart formats o_docx f_docx', 'trois_formats.4': 'depart formats o_docx o_html f_html', 'trois_formats.5': 'depart formats o_docx o_html o_md f_md',
   'trois_formats.6': 'depart formats o_md raisons', 'trois_formats.7': 'depart formats o_md raisons so', 'trois_formats.8': 'depart formats o_md raisons de', 'trois_formats.9': 'depart formats o_md raisons ou',
-  'plus_petit_harnais.1': 'M demande', 'plus_petit_harnais.2': 'M demande reponse doute', 'plus_petit_harnais.3': 'M demande reponse doute fichier', 'plus_petit_harnais.4': 'M demande reponse fichier ajuste', 'plus_petit_harnais.5': 'M doc eteint disque', 'plus_petit_harnais.6': 'M doc eteint disque agents pose vide', 'plus_petit_harnais.7': 'M doc eteint disque agents pose monagents',
+  // Ordre du montage : brancher, plus petit harnais (identité), porte, ce qui part, six dossiers.
+  // Étape brancher_moteur : le dossier vide, ouvert au pas 5, reste affiché ; de 9 à 13, l'emplacement dont parle le pas reste net.
+  'brancher_moteur.1': 'T cases vide', 'brancher_moteur.2': 'T cases un vide', 'brancher_moteur.3': 'T cases un deux vide', 'brancher_moteur.4': 'T cases un deux trois vide', 'brancher_moteur.5': 'T cases un deux trois racine', 'brancher_moteur.6': 'T cases un deux trois racine', 'brancher_moteur.7': 'T cases un deux trois racine', 'brancher_moteur.8': 'T cases un deux trois racine repond', 'brancher_moteur.9': 'T cases un deux trois racine foc1', 'brancher_moteur.10': 'T cases un deux trois racine foc2', 'brancher_moteur.11': 'T cases un deux trois racine foc2', 'brancher_moteur.12': 'T cases un deux trois racine foc3', 'brancher_moteur.13': 'T cases un deux trois racine foc3',
+  'plus_petit_harnais.1': 'M demande', 'plus_petit_harnais.2': 'M demande reponse doute', 'plus_petit_harnais.3': D8 + ' conv', 'plus_petit_harnais.4': D8 + ' points memo11', 'plus_petit_harnais.5': E8 + ' points memo11 ecrit', 'plus_petit_harnais.6': E8 + ' classe', 'plus_petit_harnais.7': E8 + ' classe', 'plus_petit_harnais.8': 'M demande reponse doute fichier', 'plus_petit_harnais.9': 'M demande reponse fichier ajuste', 'plus_petit_harnais.10': 'M doc eteint disque', 'plus_petit_harnais.11': 'M doc eteint disque', 'plus_petit_harnais.12': E8 + ' tout designe', 'plus_petit_harnais.13': E8 + ' points memo11',
+  'porte_dossier.1': D12, 'porte_dossier.2': D12 + ' tout designe', 'porte_dossier.3': D12 + ' tout plan', 'porte_dossier.4': T12, 'porte_dossier.5': T12, 'porte_dossier.6': T12 + ' claude', 'porte_dossier.7': T12 + ' claude', 'porte_dossier.8': T12 + ' claude',
   'ce_qui_part.1': 'racine question', 'ce_qui_part.2': 'N', 'ce_qui_part.3': 'N fournisseur', 'ce_qui_part.4': 'N fournisseur envoi', 'ce_qui_part.5': 'N fournisseur envoi range', 'ce_qui_part.6': 'N fournisseur envoi range loin fiche', 'ce_qui_part.7': 'N fournisseur envoi range loin fiche interdits', 'ce_qui_part.8': 'R',
-  // Étape 9 : le dossier fait à la main au pas 7.7 reste affiché ; de 8 à 12, l'emplacement dont parle le pas reste net.
-  'brancher_moteur.1': 'T cases monagents', 'brancher_moteur.2': 'T cases un monagents', 'brancher_moteur.3': 'T cases un deux monagents', 'brancher_moteur.4': 'T cases un deux trois monagents', 'brancher_moteur.5': 'T cases un deux trois monagents', 'brancher_moteur.6': 'T cases un deux trois monagents', 'brancher_moteur.7': 'T cases un deux trois monagents repond', 'brancher_moteur.8': 'T cases un deux trois monagents foc1', 'brancher_moteur.9': 'T cases un deux trois monagents foc2', 'brancher_moteur.10': 'T cases un deux trois monagents foc2', 'brancher_moteur.11': 'T cases un deux trois monagents foc3', 'brancher_moteur.12': 'T cases un deux trois monagents foc3',
   'six_dossiers.1': 'K racine photo', 'six_dossiers.2': K10 + ' racine', 'six_dossiers.3': K10 + ' racine petit', 'six_dossiers.4': D10 + ' deroule', 'six_dossiers.5': D10 + ' noms3 neuf3', 'six_dossiers.6': D10 + ' noms6 neuf6', 'six_dossiers.7': S10 + ' deplie', 'six_dossiers.8': S10 + ' melange', 'six_dossiers.9': S10 + ' pile', 'six_dossiers.10': S10 + ' pile permission', 'six_dossiers.11': S10 + ' pile premiers',
-  'identite_persona.1': D11 + ' conv', 'identite_persona.2': D11 + ' points', 'identite_persona.3': D11 + ' points memo11', 'identite_persona.4': E11 + ' points memo11 ecrit', 'identite_persona.5': E11 + ' classe', 'identite_persona.6': E11 + ' classe', 'identite_persona.7': E11 + ' points memo11',
-  'porte_dossier.1': D12, 'porte_dossier.2': D12 + ' tout plan', 'porte_dossier.3': D12 + ' tout designe', 'porte_dossier.4': T12, 'porte_dossier.5': T12, 'porte_dossier.6': T12 + ' claude', 'porte_dossier.7': T12 + ' claude remplace', 'porte_dossier.8': T12 + ' claude',
   'skill.1': D13 + ' deplie13', 'skill.2': D13 + ' nom13 sorties', 'skill.3': 'P trait', 'skill.4': P13, 'skill.5': P13 + ' bulle', 'skill.6': P13 + ' bulle fige', 'skill.7': 'P partage', 'skill.8': 'P filiation', 'skill.9': D13 + ' trois13', 'skill.10': D13 + ' nom13', 'skill.11': D13 + ' nom13 depot',
   'journal.1': 'J cal', 'journal.2': F14 + ' ferme neuve', 'journal.3': F14 + ' ferme neuve journal', 'journal.4': D14 + ' jour', 'journal.5': D14 + ' fini', 'journal.6': D14 + ' fini fente', 'journal.7': D14 + ' fini pieces14', 'journal.8': D14 + ' fini memento',
   'fenetre_remplie.1': 'F', 'fenetre_remplie.2': F14, 'fenetre_remplie.3': 'F repere', 'fenetre_remplie.4': 'F poids', 'fenetre_remplie.5': 'F poids melange', 'fenetre_remplie.6': 'F poids melange pourquoi', 'fenetre_remplie.7': 'F poids court', 'fenetre_remplie.8': 'F poids court jauge', 'fenetre_remplie.9': 'F poids court gestes',
@@ -1637,32 +1638,32 @@ const SCENES = parCle({
 // la largeur, le texte se resserre, le cheval du coin s'efface.
 // Le montage fini, les côtés s'échangent : à partir de cette étape, l'image est à gauche.
 const INVERSE = N('fenetre_remplie');
-const LARGE = id => Number(id.split('.')[0]) >= N('plus_petit_harnais') && /(^| )[NCH]( |$)/.test(SCENES[id] || '');
+const LARGE = id => Number(id.split('.')[0]) > N('trois_formats') && /(^| )[NCH]( |$)/.test(SCENES[id] || '');
 const AVOUS = parCle({
   'memoire_chatbot.4': {titre: true},
-  'plus_petit_harnais.7': {titre: true},
-  'brancher_moteur.5': {titre: true}, 'brancher_moteur.6': {},
-  'brancher_moteur.7': {dire: true, coche: "C'est fait, il m'a lu mes trois lignes"},
+  'brancher_moteur.5': {titre: true}, 'brancher_moteur.6': {}, 'brancher_moteur.7': {},
+  'brancher_moteur.8': {dire: true, coche: "C'est fait, mon agent m'a répondu"},
   // « Si ce n'est pas encore fait » : les commandes d'installation, en référence.
-  'brancher_moteur.8': {}, 'brancher_moteur.9': {}, 'brancher_moteur.10': {}, 'brancher_moteur.11': {}, 'brancher_moteur.12': {},
-  'six_dossiers.11': {
+  'brancher_moteur.9': {}, 'brancher_moteur.10': {}, 'brancher_moteur.11': {}, 'brancher_moteur.12': {}, 'brancher_moteur.13': {},
+  'plus_petit_harnais.7': {
     titre: true,
-    boutons: [{texte: 'Copier le prompt 01', fichier: '01_architecture.md'}, {texte: 'Copier le prompt 02', fichier: '02_productions_cours_vibe_coding.md'}],
-    coche: "C'est fait, l'agent a créé mes dossiers",
-  },
-  'identite_persona.6': {
-    titre: true,
-    boutons: [{texte: 'Copier le prompt 03', fichier: '03_identite_persona.md'}],
+    boutons: [{texte: 'Copier le prompt 01', fichier: '01_identite_persona.md'}],
     coche: "C'est fait, mon agent a écrit mes deux fichiers",
   },
-  'porte_dossier.8': {
+  'plus_petit_harnais.8': {dire: true},
+  'six_dossiers.11': {
+    titre: true,
+    boutons: [{texte: 'Copier le prompt 04', fichier: '04_architecture.md'}, {texte: 'Copier le prompt 05', fichier: '05_productions_cours_vibe_coding.md'}],
+    coche: "C'est fait, l'agent a créé mes dossiers",
+  },
+  'porte_dossier.7': {
     titre: true,
     boutons: [
-      {texte: 'Copier le prompt 04', fichier: '04_agents.md'},
-      {texte: 'Copier le prompt 05, Claude Code', fichier: '05_hook_claude_code.md', second: true},
+      {texte: 'Copier le prompt 02', fichier: '02_agents.md'},
+      {texte: 'Copier le prompt 03, Claude Code', fichier: '03_hook_claude_code.md', second: true},
     ],
-    coche: "C'est fait, mon agent a écrit AGENTS.md",
   },
+  'porte_dossier.8': {dire: true, coche: "C'est fait, il m'a répondu sans que je désigne le fichier"},
   'skill.11': {
     titre: true,
     boutons: ['journaling', 'exploration_perso', 'fiche'].map(nom => ({texte: 'Télécharger ' + nom, dossier: nom})),
@@ -1678,9 +1679,8 @@ const AVOUS = parCle({
   'tout_oublie.7': {titre: true, boutons: ['propose_formation', 'conception_numerique'].map(nom => ({texte: 'Télécharger ' + nom, dossier: nom})), dire: true},
   'origine_idee.4': {titre: true, dire: true},
 });
-const POLAROID = parCle({
-  'porte_dossier.1': {legende: 'AGENTS.md : ce qui se trouve où', dessin: '<path d="M6 16h17l5 6h26v28H6z"/><path d="M38 50V32h10v18"/><circle cx="45.5" cy="41" r="1.2" fill="#F2EFE6"/>'},
-});
+// Le polaroïd sur le texte d'un pas : aucun depuis que la porte précède Memento.
+const POLAROID = parCle({});
 // Hors des « À vous » : un pas peut offrir à copier sa première commande ou un prompt du kit, à télécharger le dossier d'une skill.
 const COPIE = ['super_pouvoirs.8'].map(ID);
 const BOUTONS = parCle({
@@ -2294,7 +2294,7 @@ function jouer(id) {
   const jetons = (SCENES[id] || '').split(' ').filter(Boolean);
   const n = Number(id.split('.')[0]), k = Number(id.split('.')[1]);
   longer(n);
-  if (n < N('plus_petit_harnais')) {
+  if (n <= N('trois_formats')) {
     // Le mode d'emploi porte le zéro : il se joue dans la scène du haut, par-dessus le papier.
     $('seuil').className = 'seuil' + (n ? '' : jetons.map(j => ' a-' + j).join(''));
     const resserre = jetons.includes('zoom');
@@ -2461,7 +2461,7 @@ const etat = Object.assign({sys: '', agent: '', faites: []}, (() => { try { retu
 const garder = () => { try { localStorage.setItem(MEMOIRE, JSON.stringify(etat)); } catch (e) { /* sans mémoire, la page marche quand même */ } };
 
 // Étape 8. Le sélecteur ne montre qu'une commande à la fois ; les autres restent dans la page.
-// Les noms de lancement, au pas brancher_moteur.6, suivent l'ordre des agents.
+// Les noms de lancement, au pas brancher_moteur.7, suivent l'ordre des agents.
 document.querySelectorAll('.bas .etape').forEach(bloc => {
   const cmds = [...bloc.querySelectorAll('.cmd')];
   if (!cmds.length) return;
@@ -2470,7 +2470,7 @@ document.querySelectorAll('.bas .etape').forEach(bloc => {
   cmds[0].insertAdjacentHTML('beforebegin', '<div class="choix">' + rang('sys', SYS, 'Votre système')
     + (cmds.some(c => c.dataset.agent) ? rang('agent', AGENTS_IA, 'Votre agent IA') : '') + '</div>');
 });
-document.querySelectorAll(`[data-pas="${ID('brancher_moteur.6')}"] code`).forEach((c, i) => { c.dataset.agent = [...AGENTS_IA.keys()][i] || ''; });
+document.querySelectorAll(`[data-pas="${ID('brancher_moteur.7')}"] code`).forEach((c, i) => { c.dataset.agent = [...AGENTS_IA.keys()][i] || ''; });
 // ce_qui_part, pas 8 : le régime de chaque agent, dans le même ordre, celui du participant mis en avant.
 const REGIMES = ['abonnement payant', 'compte gratuit limité', 'compte gratuit limité', 'compte gratuit limité'];
 $('regimes').innerHTML = '<div class="tete"><span>Octobre 2026</span></div>'
