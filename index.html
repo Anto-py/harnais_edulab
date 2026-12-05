@@ -1072,6 +1072,16 @@ body.compteur .coin .tete span:last-child{opacity:1}
 .mem4 rect{fill:rgba(18,118,118,.16);stroke:var(--orange);stroke-width:2}
 .mem4 text{font:600 10.5px Inter,sans-serif;fill:var(--teal-sombre)}
 .mem4 text.par{font-weight:500;font-style:italic;fill:var(--gris)}
+/* Étape 3, pas 5 : la fenêtre se remplit, la zone de 60 à 70 % hachurée, la qualité qui baisse au-delà. */
+.t-qualite .b4{opacity:.15;transition:opacity .5s}
+.t-qualite .e-qualite{opacity:1;transition:opacity .4s}
+.rempli3{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0)}
+.t-qualite .rempli3{transform:scaleY(.94);transition:transform 3.2s ease-in .6s}
+.hach3,.lab3{opacity:0}
+.t-qualite .hach3,.t-qualite .lab3{opacity:1;transition:opacity .5s .3s}
+.lab3{font:600 10.5px Inter,sans-serif;fill:#B8431A}
+.main3{font:600 21px Caveat,'Bradley Hand',cursive;fill:var(--ink);opacity:0}
+.t-qualite .main3{opacity:1;transition:opacity .6s 3.4s}
 
 /* Aide de relecture du prototype */
 
@@ -1149,6 +1159,14 @@ body.compteur .coin .tete span:last-child{opacity:1}
         <g class="b4" style="--i:1"><rect x="-100" y="95" width="270" height="32" rx="2"/><text x="-90" y="115">la conversation en cours</text></g>
         <g class="b4" style="--i:2"><rect x="-100" y="135" width="270" height="32" rx="2"/><text x="-90" y="155">ce qu'on y a ajouté</text></g>
         <g class="mem4"><rect x="-100" y="55" width="270" height="32" rx="2"/><text x="-90" y="75">votre mémoire</text><text class="par" x="160" y="75" text-anchor="end">placée par le fournisseur</text></g>
+        <g class="cache e-qualite">
+          <defs><linearGradient id="degrade3" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#127676" stop-opacity=".32"/><stop offset=".6" stop-color="#127676" stop-opacity=".32"/><stop offset=".72" stop-color="#5d6b6b" stop-opacity=".38"/><stop offset="1" stop-color="#5d6b6b" stop-opacity=".6"/></linearGradient>
+          <pattern id="hach3" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="3" height="7" fill="#E4632E"/></pattern></defs>
+          <rect class="rempli3" x="-109" y="46" width="288" height="188" fill="url(#degrade3)"/>
+          <rect class="hach3" x="-109" y="102" width="288" height="19" fill="url(#hach3)" opacity=".6"/>
+          <text class="lab3" x="172" y="97" text-anchor="end">60 à 70 %</text>
+          <text class="main3" x="-96" y="80" transform="rotate(-4 -96 80)">la qualité baisse</text>
+        </g>
         <g class="fant"><rect style="--i:0" x="30" y="18" width="150" height="14" rx="2"/><rect style="--i:1" x="-110" y="246" width="130" height="14" rx="2"/><rect style="--i:2" x="34" y="246" width="120" height="14" rx="2"/><rect style="--i:3" x="-60" y="264" width="170" height="14" rx="2"/></g>
       </g>
       <path class="regard" pathLength="1" d="M250,88 L180,45 M250,88 L180,235"/>
@@ -1608,7 +1626,7 @@ const SCENES = parCle({
   '0.1': 'invite', '0.2': 'propos', '0.3': 'corde', '0.4': 'corde touches', '0.5': '',
   'jardin_clos.1': '', 'jardin_clos.2': H1, 'jardin_clos.3': J1, 'jardin_clos.4': J1 + ' dedans brins', 'jardin_clos.5': J1 + ' bandes', 'jardin_clos.6': J1 + ' bandes autre', 'jardin_clos.7': J1 + ' bandes autre ordi',
   'cheval.1': 'long trait sangles gris phrase', 'cheval.2': 'long trait sangles gris modele', 'cheval.3': 'long trait sangles mot fardeau allume',
-  'fenetre_contexte.1': 'long trait sangles gris zoom fenetre bandes', 'fenetre_contexte.2': 'long trait sangles gris zoom fenetre bandes vide fantomes', 'fenetre_contexte.3': 'long trait sangles gris zoom fenetre bandes vide memoire4', 'fenetre_contexte.4': 'long trait sangles gris zoom fenetre bandes oeillere', 'fenetre_contexte.5': 'long trait sangles gris zoom fenetre bandes oeillere',
+  'fenetre_contexte.1': 'long trait sangles gris zoom fenetre bandes', 'fenetre_contexte.2': 'long trait sangles gris zoom fenetre bandes vide fantomes', 'fenetre_contexte.3': 'long trait sangles gris zoom fenetre bandes vide memoire4', 'fenetre_contexte.4': 'long trait sangles gris zoom fenetre bandes oeillere', 'fenetre_contexte.5': 'long trait sangles gris zoom fenetre bandes oeillere qualite',
   'cinq_pieces.1': 'long trait sangles gris cinq colonne oeilteal', 'cinq_pieces.2': 'long trait sangles gris cinq colonne oeilteal', 'cinq_pieces.3': 'long trait sangles gris cinq colonne oeilteal', 'cinq_pieces.4': 'long trait sangles gris cinq colonne oeilteal', 'cinq_pieces.5': 'long trait sangles gris cinq colonne oeilteal', 'cinq_pieces.6': 'long trait sangles gris cinq colonne oeilteal', 'cinq_pieces.7': 'long trait sangles cinq colonne oeilteal tous mentions', 'cinq_pieces.8': 'long trait sangles cinq oeilteal tous', 'cinq_pieces.9': J6,
   // Étape 6 : les trois fichiers du kit (pas 1) deviennent trois cartes ; chaque carte s'ouvre sur son code (o_), la carte du pas est en avant (f_).
   'trois_formats.1': 'depart kit', 'trois_formats.2': 'depart formats',
@@ -1616,7 +1634,7 @@ const SCENES = parCle({
   'trois_formats.6': 'depart formats o_md raisons', 'trois_formats.7': 'depart formats o_md raisons so', 'trois_formats.8': 'depart formats o_md raisons de', 'trois_formats.9': 'depart formats o_md raisons ou',
   // Ordre du montage : brancher, plus petit harnais (identité), porte, ce qui part, six dossiers.
   // Étape brancher_moteur : le dossier vide, ouvert au pas 6, reste affiché ; au pas 5 et de 11 à 14, l'emplacement dont parle le pas reste net.
-  'brancher_moteur.1': 'T cases vide', 'brancher_moteur.2': 'T cases un vide', 'brancher_moteur.3': 'T cases un deux vide', 'brancher_moteur.4': 'T cases un deux trois vide', 'brancher_moteur.5': 'T cases un deux trois vide foc1', 'brancher_moteur.6': 'T cases un deux trois racine', 'brancher_moteur.7': 'T cases un deux trois racine', 'brancher_moteur.8': 'T cases un deux trois racine', 'brancher_moteur.9': 'T cases un deux trois racine repond', 'brancher_moteur.10': 'T cases un deux trois racine', 'brancher_moteur.11': 'T cases un deux trois racine foc2', 'brancher_moteur.12': 'T cases un deux trois racine foc2', 'brancher_moteur.13': 'T cases un deux trois racine foc3', 'brancher_moteur.14': 'T cases un deux trois racine foc3',
+  'brancher_moteur.1': 'T cases vide', 'brancher_moteur.2': 'T cases un vide', 'brancher_moteur.3': 'T cases un deux vide', 'brancher_moteur.4': 'T cases un deux trois vide', 'brancher_moteur.5': 'T cases un deux trois vide foc1', 'brancher_moteur.6': 'T cases un deux trois racine', 'brancher_moteur.7': 'T cases un deux trois racine', 'brancher_moteur.8': 'T cases un deux trois racine', 'brancher_moteur.9': 'T cases un deux trois racine foc2', 'brancher_moteur.10': 'T cases un deux trois racine foc2', 'brancher_moteur.11': 'T cases un deux trois racine foc3', 'brancher_moteur.12': 'T cases un deux trois racine foc3', 'brancher_moteur.13': 'T cases un deux trois racine', 'brancher_moteur.14': 'T cases un deux trois racine repond',
   'plus_petit_harnais.1': 'M demande', 'plus_petit_harnais.2': 'M demande reponse doute', 'plus_petit_harnais.3': 'O racine conv points', 'plus_petit_harnais.4': E8 + ' points ecrit', 'plus_petit_harnais.5': E8 + ' classe', 'plus_petit_harnais.6': E8 + ' classe', 'plus_petit_harnais.7': 'M demande reponse doute fichier', 'plus_petit_harnais.8': 'M demande reponse fichier ajuste', 'plus_petit_harnais.9': 'M doc eteint disque', 'plus_petit_harnais.10': 'M doc eteint disque appel', 'plus_petit_harnais.11': E8 + ' tout designe attendu', 'plus_petit_harnais.12': E8 + ' points',
   'porte_dossier.1': D12, 'porte_dossier.2': D12 + ' tout designe', 'porte_dossier.3': D12 + ' tout plan', 'porte_dossier.4': T12, 'porte_dossier.5': T12, 'porte_dossier.6': T12 + ' claude', 'porte_dossier.7': T12 + ' claude', 'porte_dossier.8': T12 + ' claude',
   'ce_qui_part.1': F11 + ' question', 'ce_qui_part.2': 'N', 'ce_qui_part.3': 'N fournisseur', 'ce_qui_part.4': 'N fournisseur envoi', 'ce_qui_part.5': 'N fournisseur envoi range', 'ce_qui_part.6': 'N fournisseur envoi range loin fiche', 'ce_qui_part.7': 'N fournisseur envoi range loin fiche interdits', 'ce_qui_part.8': 'R',
@@ -1646,10 +1664,10 @@ const SCENES = parCle({
 const INVERSE = N('fenetre_remplie');
 const LARGE = id => Number(id.split('.')[0]) > N('trois_formats') && /(^| )[NCH]( |$)/.test(SCENES[id] || '');
 const AVOUS = parCle({
-  'brancher_moteur.6': {titre: true}, 'brancher_moteur.7': {}, 'brancher_moteur.8': {},
-  'brancher_moteur.9': {dire: true, coche: "C'est fait, mon agent m'a répondu"},
-  // « Si ce n'est pas encore fait » : les commandes d'installation, en référence.
-  'brancher_moteur.10': {}, 'brancher_moteur.11': {}, 'brancher_moteur.12': {}, 'brancher_moteur.13': {}, 'brancher_moteur.14': {},
+  // Tout se fait sur place : du téléchargement de VSCodium au premier échange avec l'agent.
+  'brancher_moteur.5': {titre: true}, 'brancher_moteur.6': {}, 'brancher_moteur.7': {}, 'brancher_moteur.8': {},
+  'brancher_moteur.9': {}, 'brancher_moteur.10': {}, 'brancher_moteur.11': {}, 'brancher_moteur.12': {}, 'brancher_moteur.13': {},
+  'brancher_moteur.14': {dire: true, coche: "C'est fait, mon agent m'a répondu"},
   'plus_petit_harnais.6': {
     titre: true,
     boutons: [{texte: 'Copier le prompt 01', fichier: '01_identite_persona.md'}],
@@ -2466,7 +2484,7 @@ const etat = Object.assign({sys: '', agent: '', faites: []}, (() => { try { retu
 const garder = () => { try { localStorage.setItem(MEMOIRE, JSON.stringify(etat)); } catch (e) { /* sans mémoire, la page marche quand même */ } };
 
 // Étape 8. Le sélecteur ne montre qu'une commande à la fois ; les autres restent dans la page.
-// Les noms de lancement, au pas brancher_moteur.8, suivent l'ordre des agents.
+// Les noms de lancement, au pas brancher_moteur.13, suivent l'ordre des agents.
 document.querySelectorAll('.bas .etape').forEach(bloc => {
   const cmds = [...bloc.querySelectorAll('.cmd')];
   if (!cmds.length) return;
@@ -2475,7 +2493,7 @@ document.querySelectorAll('.bas .etape').forEach(bloc => {
   cmds[0].insertAdjacentHTML('beforebegin', '<div class="choix">' + rang('sys', SYS, 'Votre système')
     + (cmds.some(c => c.dataset.agent) ? rang('agent', AGENTS_IA, 'Votre agent IA') : '') + '</div>');
 });
-document.querySelectorAll(`[data-pas="${ID('brancher_moteur.8')}"] code`).forEach((c, i) => { c.dataset.agent = [...AGENTS_IA.keys()][i] || ''; });
+document.querySelectorAll(`[data-pas="${ID('brancher_moteur.13')}"] code`).forEach((c, i) => { c.dataset.agent = [...AGENTS_IA.keys()][i] || ''; });
 // ce_qui_part, pas 8 : le régime de chaque agent, dans le même ordre, celui du participant mis en avant.
 const REGIMES = ['abonnement payant', 'compte gratuit limité', 'compte gratuit limité', 'compte gratuit limité'];
 $('regimes').innerHTML = '<div class="tete"><span>Octobre 2026</span></div>'

@@ -126,7 +126,7 @@ window.MONTAGE = [
     "texte": [
      "Bien avant d'atteindre cette limite, dès que la fenêtre est remplie à 60 ou 70 %, <mark class=\"these\">la qualité des réponses diminue</mark>, et de plus en plus à mesure qu'elle se remplit. Pour un projet long, c'est un vrai problème. Le harnais y répondra."
     ],
-    "ecran": "À mettre en scène, porte 8. Provisoirement, l'image du pas 4 reste : l'œillère et ses deux lignes bordent le rectangle."
+    "ecran": "L'œillère et ses deux lignes restent ; les trois bandes pâlissent. La fenêtre se remplit par le bas jusqu'à presque son bord. Une bande hachurée orange la traverse entre 60 et 70 % de sa hauteur, notée « 60 à 70 % » en orange. Au-delà, le remplissage passe du sarcelle au gris, de plus en plus. En haut, à la main : « la qualité baisse »."
    }
   ]
  },
@@ -281,7 +281,7 @@ window.MONTAGE = [
    {
     "id": "6.1",
     "texte": [
-     "Qui transmettra vos fichiers au modèle ? Un programme. Il vous en faut trois, installés avant la journée."
+     "Qui transmettra vos fichiers au modèle ? Un programme. Il vous en faut trois, que vous allez installer maintenant."
     ],
     "ecran": "La carte « Votre dossier », vide. Au-dessus, trois emplacements numérotés, empilés, encore vides et en pointillé ; chacun prend son nom au pas qui le présente : l'éditeur de code, uv, l'agent IA."
    },
@@ -311,18 +311,18 @@ window.MONTAGE = [
    {
     "id": "6.5",
     "texte": [
-     "Si VSCodium n'est pas encore sur votre ordinateur, téléchargez-le sur sa <a href=\"https://github.com/VSCodium/vscodium/releases\">page des versions</a>. Elle propose des dizaines de fichiers ; un seul vous concerne. Son numéro de version change à chaque mise à jour : repérez-le par la fin de son nom.",
+     "<strong>À vous.</strong> Commencez par télécharger VSCodium sur sa <a href=\"https://github.com/VSCodium/vscodium/releases\">page des versions</a>. Elle propose des dizaines de fichiers ; un seul vous concerne. Son numéro de version change à chaque mise à jour : repérez-le par la fin de son nom.",
      "Sur Mac, prenez le fichier qui finit par <code>.dmg</code> : celui qui contient <code>arm64</code> si votre Mac a une puce Apple, <code>x64</code> s'il a un processeur Intel. Le menu Pomme, puis À propos de ce Mac, vous dit lequel. Ouvrez le fichier, puis glissez VSCodium dans le dossier Applications.",
      "Sur Windows, prenez le fichier qui commence par <code>VSCodiumUserSetup-x64</code> et finit par <code>.exe</code>, puis lancez-le. Il installe VSCodium pour votre seul compte, <mark class=\"these\">sans demander de droits d'administrateur</mark>. Sur un rare PC à puce ARM, prenez celui qui contient <code>arm64</code>."
     ],
-    "ecran": "Le premier emplacement, l'éditeur, reste net ; les deux autres pâlissent. Le dossier reste vide."
+    "ecran": "Première bande « À vous ». Le premier emplacement, l'éditeur, reste net ; les deux autres pâlissent. Le dossier reste vide."
    },
    {
     "id": "6.6",
     "texte": [
-     "<strong>À vous.</strong> Ouvrez VSCodium. Dans le menu File, <mark class=\"geste\">cochez Auto Save</mark> : l'agent lit le fichier enregistré sur le disque, pas ce qui s'affiche à l'écran. Créez un dossier vide et ouvrez-le dans VSCodium. Pas dans un dossier qui se synchronise avec le cloud (OneDrive, Google Drive, Dropbox ou autre) : la synchronisation peut bloquer ou dupliquer des fichiers pendant que l'agent les écrit. La copie en ligne viendra par un autre chemin, à l'étape 24."
+     "Ouvrez VSCodium. Dans le menu File, <mark class=\"geste\">cochez Auto Save</mark> : l'agent lit le fichier enregistré sur le disque, pas ce qui s'affiche à l'écran. Créez un dossier vide et ouvrez-le dans VSCodium. Pas dans un dossier qui se synchronise avec le cloud (OneDrive, Google Drive, Dropbox ou autre) : la synchronisation peut bloquer ou dupliquer des fichiers pendant que l'agent les écrit. La copie en ligne viendra par un autre chemin, à l'étape 24."
     ],
-    "ecran": "Première bande « À vous ». Dans la carte « Votre dossier », une seule ligne se pose : `mon_harnais/`, vide. Le cheval du coin, sans couleur depuis la fin de l'étape 6, reçoit son compteur : « 0 pièce sur 6 »."
+    "ecran": "La bande « À vous » continue. Dans la carte « Votre dossier », une seule ligne se pose : `mon_harnais/`, vide. Le cheval du coin, sans couleur depuis la fin de l'étape 6, reçoit son compteur : « 0 pièce sur 6 »."
    },
    {
     "id": "6.7",
@@ -334,26 +334,12 @@ window.MONTAGE = [
    {
     "id": "6.8",
     "texte": [
-     "Lancez l'agent par son nom : <code>claude</code>, <code>codex</code>, <code>agy</code> ou <code>vibe</code>. La première fois, il vous pose quelques questions pour finir son installation : il vous demande de vous connecter à votre compte, le plus souvent en ouvrant votre navigateur, et parfois de choisir l'apparence de l'écran ou d'accorder votre confiance au dossier. Ce n'est pas une panne : lisez chaque question et répondez-y. Le dossier est le vôtre, vous pouvez lui faire confiance. Une fois ces questions passées, tout est prêt."
+     "Dans ce terminal, installez maintenant les deux autres programmes : uv, puis votre agent IA."
     ],
-    "ecran": "Dans le texte, les quatre noms de lancement, celui de l'agent choisi étant surligné de jaune."
+    "ecran": "Les trois emplacements restent, tous nets. Aux deux pas suivants, le deuxième, uv, reste net ; aux deux d'après, le troisième, l'agent."
    },
    {
     "id": "6.9",
-    "texte": [
-     "Puis demandez-lui : « Que contient ce dossier ? ». Il vous répond qu'il est vide : c'est normal, vous allez le remplir. <mark class=\"these\">Le cheval est attelé</mark>."
-    ],
-    "ecran": "Dans le terminal du troisième emplacement, le curseur s'efface et trois traits de réponse s'écrivent. Une case à cocher : « c'est fait, mon agent m'a répondu ». Cochée, elle trace la bride et les œillères sur le cheval du coin, en orange. Compteur : 1 pièce sur 6."
-   },
-   {
-    "id": "6.10",
-    "texte": [
-     "<strong>Si ce n'est pas encore fait.</strong> Installez uv et votre agent IA, dans le terminal de VSCodium ouvert comme ci-dessus."
-    ],
-    "ecran": "Les trois emplacements restent, en référence, tous nets. Du pas 11 au pas 12, le deuxième, uv, reste net ; aux pas 13 et 14, le troisième, l'agent."
-   },
-   {
-    "id": "6.11",
     "texte": [
      "Installez d'abord uv. Copiez la ligne de votre système, collez-la dans le terminal, validez. Sur Mac :",
      {
@@ -371,14 +357,14 @@ window.MONTAGE = [
     "ecran": "Un sélecteur de système (Mac, Windows). La commande de uv pour le système choisi, dans un bloc de code avec son bouton « copier ». Sous Windows, une seconde commande de secours, par winget, dans un second bloc."
    },
    {
-    "id": "6.12",
+    "id": "6.10",
     "texte": [
      "Le terminal ouvert ne connaît pas encore le programme que vous venez d'installer : il faut le relancer. Sur Mac, <mark class=\"geste\">fermez le terminal en cliquant sur la corbeille</mark>, à droite de sa bande, puis ouvrez-en un nouveau. Sur Windows, cela ne suffit pas : <mark class=\"geste\">fermez VSCodium tout entier, puis relancez-le</mark>, et rouvrez le terminal. Tapez ensuite <code>uv --version</code>. Un numéro s'affiche : uv est en place."
     ],
     "ecran": "Dans le texte, la commande `uv --version`."
    },
    {
-    "id": "6.13",
+    "id": "6.11",
     "texte": [
      "Installez ensuite un agent IA, de la même façon : copiez la ligne de votre système, collez-la dans le terminal, validez.",
      "Claude Code, sur Mac :",
@@ -413,16 +399,30 @@ window.MONTAGE = [
      {
       "code": "uv tool install mistral-vibe"
      },
-     "Attendez ensuite que le programme se télécharge : cela peut prendre un moment, et certains installateurs n'affichent rien pendant ce temps. Ne fermez pas le terminal avant qu'il vous rende la main, quand une nouvelle ligne attend votre prochaine commande. Si l'installateur de Codex demande « Start Codex now? », tapez n, puis Entrée : vous le lancerez au pas suivant."
+     "Attendez ensuite que le programme se télécharge : cela peut prendre un moment, et certains installateurs n'affichent rien pendant ce temps. Ne fermez pas le terminal avant qu'il vous rende la main, quand une nouvelle ligne attend votre prochaine commande. Si l'installateur de Codex demande « Start Codex now? », tapez n, puis Entrée : vous le lancerez une fois le terminal relancé."
     ],
     "ecran": "Un sélecteur à deux rangs : le système (Mac, Windows) et l'agent (Claude Code, Codex, Antigravity, Mistral Vibe). Une seule commande s'affiche, celle du couple choisi, dans un bloc de code avec son bouton « copier ». Les huit commandes du script sont toutes dans la page, le sélecteur n'en montre qu'une à la fois."
    },
    {
+    "id": "6.12",
+    "texte": [
+     "Relancez encore le terminal, de la même façon : sur Mac, <mark class=\"geste\">fermez le terminal par la corbeille</mark> ; sur Windows, <mark class=\"geste\">fermez VSCodium tout entier, puis relancez-le</mark>."
+    ],
+    "ecran": "Même image qu'au pas 11 : le troisième emplacement, l'agent, reste net."
+   },
+   {
+    "id": "6.13",
+    "texte": [
+     "Lancez maintenant l'agent par son nom : <code>claude</code>, <code>codex</code>, <code>agy</code> ou <code>vibe</code>. La première fois, il vous pose quelques questions pour finir son installation : il vous demande de vous connecter à votre compte, le plus souvent en ouvrant votre navigateur, et parfois de choisir l'apparence de l'écran ou d'accorder votre confiance au dossier. Ce n'est pas une panne : lisez chaque question et répondez-y. Le dossier est le vôtre, vous pouvez lui faire confiance. Une fois ces questions passées, tout est prêt."
+    ],
+    "ecran": "Dans le texte, les quatre noms de lancement, celui de l'agent choisi étant surligné de jaune."
+   },
+   {
     "id": "6.14",
     "texte": [
-     "Relancez encore le terminal, de la même façon : sur Mac, <mark class=\"geste\">fermez le terminal par la corbeille</mark> ; sur Windows, <mark class=\"geste\">fermez VSCodium tout entier, puis relancez-le</mark>. Lancez alors l'agent comme ci-dessus."
+     "Puis demandez-lui : « Que contient ce dossier ? ». Il vous répond qu'il est vide : c'est normal, vous allez le remplir. <mark class=\"these\">Le cheval est attelé</mark>."
     ],
-    "ecran": "Même image qu'au pas 13 : le troisième emplacement, l'agent, reste net."
+    "ecran": "Dans le terminal du troisième emplacement, le curseur s'efface et trois traits de réponse s'écrivent. Une case à cocher : « c'est fait, mon agent m'a répondu ». Cochée, elle trace la bride et les œillères sur le cheval du coin, en orange. Compteur : 1 pièce sur 6."
    }
   ]
  },
@@ -1122,7 +1122,7 @@ window.MONTAGE = [
    {
     "id": "16.6",
     "texte": [
-     "Qui les fait tourner ? uv, que vous avez installé avant la journée, comme le dit l'étape 6. Il leur fournit Python et ce qu'il leur faut, en le téléchargeant la première fois. C'est ce qui les rend si simples à installer. Et à créer : <mark class=\"these\">demandez un petit programme à votre agent</mark>, uv le lancera de la même façon.",
+     "Qui les fait tourner ? uv, que vous avez installé à l'étape 6. Il leur fournit Python et ce qu'il leur faut, en le téléchargeant la première fois. C'est ce qui les rend si simples à installer. Et à créer : <mark class=\"these\">demandez un petit programme à votre agent</mark>, uv le lancera de la même façon.",
      "Le validateur s'intègre comme une skill, par <code>1.depot/</code>. Le voici."
     ],
     "ecran": "Au bas de l'ordinateur, sous les deux boîtes, une bande jaune apparaît, au nom de « uv » ; le socle passe au jaune avec elle. Sous le texte, un bouton jaune pour le dossier du validateur."
