@@ -292,7 +292,7 @@ body.coin-gauche .coin{right:calc(100vw - 176px)}
 .fich7 rect{fill:#fbfaf5;stroke:var(--teal);stroke-width:2}
 .fich7 text{font:600 15px Inter,sans-serif;fill:var(--ink)}
 .fich7 text.nom7{font:600 13px 'JetBrains Mono',ui-monospace,Menlo,monospace;fill:var(--teal-sombre)}
-/* plus_petit_harnais, pas 11 : IDENTITE.md n'entre dans la fenêtre que si on le demande. */
+/* plus_petit_harnais, pas 10 : IDENTITE.md n'entre dans la fenêtre que si on le demande. */
 .appel7{opacity:0;transition:opacity .5s}
 .m-appel .appel7{opacity:1;transition-delay:.4s}
 .appel7 rect{fill:none;stroke:var(--orange);stroke-width:2;stroke-dasharray:7 5}
@@ -351,10 +351,10 @@ body.coin-gauche .coin{right:calc(100vw - 176px)}
 .d-remplace .bloc11 > .l-tout:first-of-type .note::after{content:'+ vos trois lignes';font-size:11px;color:var(--orange)}
 /* plus_petit_harnais : la racine et ses seuls fichiers, avant les sous-dossiers. */
 .d-seuls .ligne.sous:not(.l-tout),.d-seuls .arche{display:none}
-/* plus_petit_harnais, pas 12 : AGENTS.md attendu, en pointillé, avant d'être écrit à l'étape 9. */
+/* plus_petit_harnais, pas 11 : AGENTS.md attendu, en pointillé, avant d'être écrit à l'étape 8. */
 .dossier.d-seuls.d-attendu .ligne.sous.l-agents{display:flex;opacity:1;transform:none;color:var(--gris);outline:1.5px dashed var(--orange);outline-offset:-2px;animation:pose .5s ease .6s both}
 .d-attendu .l-agents .note{opacity:1;font-size:0}
-.d-attendu .l-agents .note::after{content:'à écrire, étape 9';font-size:11px;color:#B8431A;text-transform:none;letter-spacing:0}
+.d-attendu .l-agents .note::after{content:'à écrire, étape 8';font-size:11px;color:#B8431A;text-transform:none;letter-spacing:0}
 /* porte_dossier et ce_qui_part : les six sous-dossiers n'existent pas encore ; au pas 9.3, ils ne sont qu'un plan. */
 .d-sansdos .l-plan,.d-sansdos .l-sub{display:none}
 .d-sansdos:not(.d-besoin) .l-besoin{display:none}
@@ -485,24 +485,17 @@ code.choisi{background:var(--jaune);font-weight:600}
 .o-conv .b11{animation:oubli 1.5s ease calc(.4s + var(--i) * 1.5s) both}
 .q11 circle{fill:#fff;stroke:var(--gris);stroke-width:2}
 .q11 .num11{font:600 13px Inter,sans-serif;fill:var(--gris);text-anchor:middle}
-.o-points .q11:not(.q4) circle{fill:var(--teal);stroke:var(--teal);transition-delay:calc(.4s + var(--i) * .35s)}
-.o-points .q11:not(.q4) .num11{fill:var(--paper);transition-delay:calc(.4s + var(--i) * .35s)}
-/* Pas 11.3 : la quatrième question reçoit la mémoire recopiée à l'étape 2. */
-.o-memo11 .q4 circle{fill:var(--orange);stroke:var(--orange)}
-.o-memo11 .q4 .num11{fill:var(--paper)}
-.memo11{opacity:0;transform:translateY(-24px);transition:opacity .2s,transform .2s}
-.o-memo11 .memo11{opacity:1;transform:none;transition:opacity .4s ease .9s,transform .8s cubic-bezier(.3,1.4,.5,1) .9s}
-.memo11 rect{fill:#fff;stroke:var(--orange);stroke-width:2}
-.memo11 text{font:600 12px ui-monospace,Menlo,monospace;fill:var(--ink);text-anchor:middle}
+.o-points .q11 circle{fill:var(--teal);stroke:var(--teal);transition-delay:calc(.4s + var(--i) * .35s)}
+.o-points .q11 .num11{fill:var(--paper);transition-delay:calc(.4s + var(--i) * .35s)}
 .mot11{font:600 14px Inter,sans-serif;fill:var(--teal-sombre);text-anchor:middle}
 .fil11{stroke:var(--teal);stroke-width:1.5}
 .o-points .mot11,.o-points .fil11{opacity:1;transition-delay:calc(.6s + var(--i) * .35s)}
-/* plus_petit_harnais, pas 3 : le chatbot oublie trois fois, puis les quatre questions prennent sa place, la quatrième encore grise. */
+/* plus_petit_harnais, pas 3 : le chatbot oublie trois fois, puis les trois questions prennent sa place. */
 @keyframes efface{to{opacity:0}}
 @keyframes apparait{from{opacity:0}to{opacity:1}}
 .o-conv.o-points .s-conv{animation:efface .5s ease 5.2s forwards}
 .o-conv.o-points .s-points{animation:apparait .5s ease 5.6s both}
-.o-conv.o-points .q11:not(.q4) circle,.o-conv.o-points .q11:not(.q4) .num11{transition-delay:calc(6s + var(--i) * .35s)}
+.o-conv.o-points .q11 circle,.o-conv.o-points .q11 .num11{transition-delay:calc(6s + var(--i) * .35s)}
 .o-conv.o-points .mot11,.o-conv.o-points .fil11{transition-delay:calc(6.2s + var(--i) * .35s)}
 .o-classe .t11{opacity:1;transition-delay:calc(.2s + var(--i) * .12s)}
 .o-classe .badge11{opacity:1;transition-delay:1.3s}
@@ -1062,7 +1055,7 @@ body.compteur .coin .tete span:last-child{opacity:1}
 .sct.m{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:600}
 .sct.big{font-family:Anton,Oswald,Impact,sans-serif;font-weight:400;letter-spacing:.03em}
 
-/* Étape 1, pas 7, et étape 2 : l'inverse du jardin, des fichiers lisibles posés sur l'ordinateur, sans mur. */
+/* Étape 1, pas 7 : l'inverse du jardin, des fichiers lisibles posés sur l'ordinateur, sans mur. */
 .ordi-g{opacity:0;transition:opacity .4s}
 .t-ordi .ordi-g{opacity:1}
 .ordi-sol{fill:none;stroke:var(--ink);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:1 1.3;stroke-dashoffset:1.15;transition:stroke-dashoffset .3s}
@@ -1079,15 +1072,6 @@ body.compteur .coin .tete span:last-child{opacity:1}
 .mem4 rect{fill:rgba(18,118,118,.16);stroke:var(--orange);stroke-width:2}
 .mem4 text{font:600 10.5px Inter,sans-serif;fill:var(--teal-sombre)}
 .mem4 text.par{font-weight:500;font-style:italic;fill:var(--gris)}
-/* Étape 2, pas 3 et 4 : la mémoire sort du jardin par recopie. */
-.copie-g{opacity:0}
-.t-copie .copie-g{opacity:1}
-.copie-fl{fill:none;stroke:var(--orange);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 1.3;stroke-dashoffset:1.15;transition:stroke-dashoffset 1s ease .3s}
-.t-copie .copie-fl{stroke-dashoffset:0}
-.copie-doc{opacity:0;transform:translateX(-30px);transition:opacity .5s ease 1.2s,transform .8s ease 1.2s}
-.t-copie .copie-doc{opacity:1;transform:none}
-.copie-doc rect{fill:#fff;stroke:var(--orange);stroke-width:3}
-.copie-doc text{font:600 22px ui-monospace,Menlo,monospace;fill:var(--ink)}
 
 /* Aide de relecture du prototype */
 
@@ -1224,7 +1208,7 @@ body.compteur .coin .tete span:last-child{opacity:1}
       </g>
       <g class="e-autre"><image href="medias/cheval_planche_4_second.png" x="1010" y="109" width="545" height="359"/></g>
 
-      <!-- Étape 1, pas 7, et étape 2 : sur votre ordinateur, des fichiers lisibles, sans mur ; memoire.txt les rejoint au pas 2.3 -->
+      <!-- Étape 1, pas 7 : sur votre ordinateur, des fichiers lisibles, sans mur -->
       <g class="ordi-g">
         <path class="ordi-sol" pathLength="1" d="M1004,548 H1556"/>
         <g class="ordi-f" style="--i:0"><path d="M1252,484 h34 l12,12 v44 h-46 z M1286,484 v12 h12"/><path class="lignes" d="M1260,506 h28 M1260,516 h28 M1260,526 h20"/></g>
@@ -1232,12 +1216,6 @@ body.compteur .coin .tete span:last-child{opacity:1}
         <g class="ordi-f" style="--i:2"><path d="M1392,484 h34 l12,12 v44 h-46 z M1426,484 v12 h12"/><path class="lignes" d="M1400,506 h28 M1400,516 h28 M1400,526 h24"/></g>
         <g class="ordi-f" style="--i:3"><path d="M1462,484 h34 l12,12 v44 h-46 z M1496,484 v12 h12"/><path class="lignes" d="M1470,506 h20 M1470,516 h28 M1470,526 h28"/></g>
         <text class="linteau" x="1280" y="590" text-anchor="middle">Sur votre ordinateur</text>
-      </g>
-
-      <!-- Étape 2, pas 3 et 4 : la mémoire du chatbot recopiée hors du jardin, dans un fichier texte -->
-      <g class="copie-g">
-        <path class="copie-fl" pathLength="1" d="M932,394 C985,420 990,470 1006,498 M990,490 L1006,498 L1008,480"/>
-        <g class="copie-doc"><rect x="1012" y="480" width="200" height="46" rx="3"/><text x="1028" y="511">memoire.txt</text></g>
       </g>
 
       <g class="cache e-kit picto" transform="translate(470,170)">
@@ -1326,10 +1304,10 @@ body.compteur .coin .tete span:last-child{opacity:1}
       </svg>
     </div>
     <div class="onze">
-      <svg id="mini11" viewBox="0 0 480 150" preserveAspectRatio="xMinYMid meet" role="img" aria-label="Un chatbot à qui l'on redit trois fois son contexte, puis quatre questions posées une fois, puis une classe décrite sans aucun nom">
+      <svg id="mini11" viewBox="0 0 480 150" preserveAspectRatio="xMinYMid meet" role="img" aria-label="Un chatbot à qui l'on redit trois fois son contexte, puis trois questions posées une fois, puis une classe décrite sans aucun nom">
         <g class="s11 s-conv"><rect class="trait8 fond8" x="10" y="4" width="330" height="142" rx="4"/><path class="trait8" d="M10,26 h330"/><circle cx="24" cy="15" r="2.5"/><circle cx="34" cy="15" r="2.5"/><text class="lab7" x="50" y="19">un chatbot</text>
           <g transform="translate(28,36)"><g class="b11" style="--i:0"><rect width="190" height="28" rx="3"/><text x="12" y="19">mon contexte</text></g></g><g transform="translate(28,72)"><g class="b11" style="--i:1"><rect width="190" height="28" rx="3"/><text x="12" y="19">mon contexte</text></g></g><g transform="translate(28,108)"><g class="b11" style="--i:2"><rect width="190" height="28" rx="3"/><text x="12" y="19">mon contexte</text></g></g></g>
-        <g class="s11 s-points"><g class="q11" style="--i:0"><circle cx="60" cy="44" r="13"/><text class="num11" x="60" y="49">1</text><path class="fil11" d="M60,59 V82"/><text class="mot11" x="60" y="96">métier, publics</text></g><g class="q11" style="--i:1"><circle cx="180" cy="44" r="13"/><text class="num11" x="180" y="49">2</text><path class="fil11" d="M180,59 V82"/><text class="mot11" x="180" y="96">contrainte</text></g><g class="q11" style="--i:2"><circle cx="300" cy="44" r="13"/><text class="num11" x="300" y="49">3</text><path class="fil11" d="M300,59 V82"/><text class="mot11" x="300" y="96">aide</text></g><g class="q11 q4" style="--i:3"><circle cx="420" cy="44" r="13"/><text class="num11" x="420" y="49">4</text><path class="fil11" d="M420,59 V82"/><text class="mot11" x="420" y="96">mémoire</text></g><g class="memo11"><rect x="372" y="110" width="96" height="24" rx="3"/><text x="420" y="127">memoire.txt</text></g></g>
+        <g class="s11 s-points"><g class="q11" style="--i:0"><circle cx="60" cy="44" r="13"/><text class="num11" x="60" y="49">1</text><path class="fil11" d="M60,59 V82"/><text class="mot11" x="60" y="96">métier, publics</text></g><g class="q11" style="--i:1"><circle cx="180" cy="44" r="13"/><text class="num11" x="180" y="49">2</text><path class="fil11" d="M180,59 V82"/><text class="mot11" x="180" y="96">contrainte</text></g><g class="q11" style="--i:2"><circle cx="300" cy="44" r="13"/><text class="num11" x="300" y="49">3</text><path class="fil11" d="M300,59 V82"/><text class="mot11" x="300" y="96">aide</text></g></g>
         <g class="s11 s-classe"><g transform="translate(60,22)"><g class="t11" style="--i:0"><path class="trait8 fond8" d="M-24,46 C-24,26 -12,19 0,19 C12,19 24,26 24,46"/><circle class="trait8 fond8" r="13"/></g></g><g transform="translate(130,22)"><g class="t11" style="--i:1"><path class="trait8 fond8" d="M-24,46 C-24,26 -12,19 0,19 C12,19 24,26 24,46"/><circle class="trait8 fond8" r="13"/></g></g><g transform="translate(200,22)"><g class="t11" style="--i:2"><path class="trait8 fond8" d="M-24,46 C-24,26 -12,19 0,19 C12,19 24,26 24,46"/><circle class="trait8 fond8" r="13"/></g></g><g transform="translate(270,22)"><g class="t11" style="--i:3"><path class="trait8 fond8" d="M-24,46 C-24,26 -12,19 0,19 C12,19 24,26 24,46"/><circle class="trait8 fond8" r="13"/></g></g><g transform="translate(95,82)"><g class="t11" style="--i:4"><path class="trait8 fond8" d="M-24,46 C-24,26 -12,19 0,19 C12,19 24,26 24,46"/><circle class="trait8 fond8" r="13"/></g></g><g transform="translate(165,82)"><g class="t11" style="--i:5"><path class="trait8 fond8" d="M-24,46 C-24,26 -12,19 0,19 C12,19 24,26 24,46"/><circle class="trait8 fond8" r="13"/></g></g><g transform="translate(235,82)"><g class="t11" style="--i:6"><path class="trait8 fond8" d="M-24,46 C-24,26 -12,19 0,19 C12,19 24,26 24,46"/><circle class="trait8 fond8" r="13"/></g></g>
           <g class="badge11"><path class="trait8" d="M378,40 L366,8 M412,40 L424,8"/><rect class="trait8 fond8" x="330" y="40" width="130" height="84" rx="6"/><path d="M330,62 V46 a6,6 0 0 1 6,-6 h118 a6,6 0 0 1 6,6 V62 Z" fill="#127676"/><rect x="383" y="47" width="24" height="6" rx="3" fill="#F2EFE6"/><rect x="346" y="84" width="98" height="16" rx="2" fill="#0D1617"/></g>
           <path class="barre11" pathLength="1" d="M320,134 L470,30"/></g>
@@ -1392,7 +1370,7 @@ body.compteur .coin .tete span:last-child{opacity:1}
         <g class="pc2" transform="translate(24,206)"><rect class="cadre8" width="432" height="186" rx="3"/><g class="pl20"><rect class="trait8 fond8" width="432" height="186" rx="3" style="stroke:var(--teal)"/><text class="nm16" x="18" y="30">un second cerveau</text><text class="mono14" x="18" y="50">3.connaissances/</text><g class="ge20"><circle cx="58" cy="112" r="22"/><ellipse cx="58" cy="112" rx="9" ry="22"/><path d="M36,112 h44 M40,100 h36 M40,124 h36"/></g><text class="lab7" x="58" y="156" text-anchor="middle">Internet</text><path class="ge20" d="M86,112 H124"/><path class="fl20" style="--i:0" pathLength="1" d="M98,104 l14,16 M112,104 l-14,16"/><g class="li20"><path d="M152,79 L216,71"/><path d="M216,71 L280,87"/><path d="M152,79 L184,131"/><path d="M216,71 L250,135"/><path d="M184,131 L250,135"/><path d="M280,87 L250,135"/></g><path class="feuille10 fi20" style="--i:0" d="M140,64 h17 l7,7 v23 h-24 z"/><path class="feuille10 fi20" style="--i:1" d="M204,56 h17 l7,7 v23 h-24 z"/><path class="feuille10 fi20" style="--i:2" d="M268,72 h17 l7,7 v23 h-24 z"/><path class="feuille10 fi20" style="--i:3" d="M172,116 h17 l7,7 v23 h-24 z"/><path class="feuille10 fi20" style="--i:4" d="M238,120 h17 l7,7 v23 h-24 z"/><g class="ag20"><rect x="338" y="88" width="66" height="46" rx="4" fill="#0D1617"/><text class="mono14" style="fill:var(--paper)" x="350" y="117">&gt;_</text><text class="lab7" x="371" y="156" text-anchor="middle">l'agent</text><path class="fl20" style="--i:2" pathLength="1" d="M332,111 H296 m8,-6 l-8,6 l8,6"/></g><text class="cp20" x="216" y="178" text-anchor="middle">compilé une fois</text></g></g>
       </svg></div>
     <div class="vingtun"><svg id="mini21" viewBox="0 0 480 400" role="img" aria-label="Huit vignettes, une par mot à emporter, puis le cheval gravé en grand, harnaché de couleur, qui tire sa charge"></svg></div>
-    <div class="scerv"><svg id="minisc" viewBox="0 0 480 400" role="img" aria-label="Le second cerveau au travail : de l'agent qui ne sait que ce qu'il a retenu jusqu'à la relecture de l'ébauche, schémas animés des étapes 19 à 24"></svg></div>
+    <div class="scerv"><svg id="minisc" viewBox="0 0 480 400" role="img" aria-label="Le second cerveau au travail : de l'agent qui ne sait que ce qu'il a retenu jusqu'à la relecture de l'ébauche, schémas animés"></svg></div>
     <div class="agents"><svg id="miniag" viewBox="0 0 480 400" role="img" aria-label="Un agent principal confie une tâche à un sous-agent, qui lit vingt sources dans sa propre fenêtre et ne rend qu'un compte rendu ; puis le schéma de la skill de recherche, avec ses explorateurs, ses vérificateurs et son relecteur sans accès à Internet"></svg></div>
     <div class="seize">
       <svg id="mini16" viewBox="0 0 480 400" role="img" aria-label="Du dossier partent deux branches : sur votre machine, FFmpeg et Whisper, puis les deux petits programmes du kit, le validateur et le pont, que uv lance sans rien demander au modèle ; en ligne, une prise MCP reliée par Internet à un agenda et à un carnet de notes">
@@ -1612,7 +1590,7 @@ const H6 = 'long trait sangles cinq oeilteal tous etiq', J6 = H6 + ' recul mur';
 // À l'étape 10, les trois supports de Leonard restent rangés en petit ; S10 est le dossier une fois nommé.
 // Les fichiers écrits aux étapes 8 et 9 y restent (F11) ; le polaroïd porte la légende AGENTS.md dès le pas 3.
 const F11 = 'agents claude icones sansdos', K10 = 'K photo note encre legendes', D10 = K10 + ' petit donne dix agents claude', S10 = D10 + ' noms6 icones sous';
-// À plus_petit_harnais, le dossier n'a pas encore de sous-dossiers ; IDENTITE.md et PERSONA.md s'y ajoutent au pas 5.
+// À plus_petit_harnais, le dossier n'a pas encore de sous-dossiers ; IDENTITE.md et PERSONA.md s'y ajoutent au pas 4.
 const D8 = 'O seuls', E8 = D8 + ' onze';
 // À l'étape 12, il garde ses pictogrammes et ses filets ; CLAUDE.md n'y prend sa ligne qu'au pas 10.
 const D12 = 'douze icones agents sansdos', T12 = D12 + ' tout besoin';
@@ -1629,18 +1607,17 @@ const H1 = 'etiq', J1 = H1 + ' recul mur';
 const SCENES = parCle({
   '0.1': 'invite', '0.2': 'propos', '0.3': 'corde', '0.4': 'corde touches', '0.5': '',
   'jardin_clos.1': '', 'jardin_clos.2': H1, 'jardin_clos.3': J1, 'jardin_clos.4': J1 + ' dedans brins', 'jardin_clos.5': J1 + ' bandes', 'jardin_clos.6': J1 + ' bandes autre', 'jardin_clos.7': J1 + ' bandes autre ordi',
-  'memoire_chatbot.1': J1 + ' bandes autre ordi', 'memoire_chatbot.2': J1 + ' bandes autre ordi', 'memoire_chatbot.3': J1 + ' bandes autre ordi copie', 'memoire_chatbot.4': J1 + ' bandes autre ordi copie',
   'cheval.1': 'long trait sangles gris phrase', 'cheval.2': 'long trait sangles gris modele', 'cheval.3': 'long trait sangles mot fardeau allume',
-  'fenetre_contexte.1': 'long trait sangles gris zoom fenetre bandes', 'fenetre_contexte.2': 'long trait sangles gris zoom fenetre bandes vide fantomes', 'fenetre_contexte.3': 'long trait sangles gris zoom fenetre bandes vide memoire4', 'fenetre_contexte.4': 'long trait sangles gris zoom fenetre bandes oeillere',
+  'fenetre_contexte.1': 'long trait sangles gris zoom fenetre bandes', 'fenetre_contexte.2': 'long trait sangles gris zoom fenetre bandes vide fantomes', 'fenetre_contexte.3': 'long trait sangles gris zoom fenetre bandes vide memoire4', 'fenetre_contexte.4': 'long trait sangles gris zoom fenetre bandes oeillere', 'fenetre_contexte.5': 'long trait sangles gris zoom fenetre bandes oeillere',
   'cinq_pieces.1': 'long trait sangles gris cinq colonne oeilteal', 'cinq_pieces.2': 'long trait sangles gris cinq colonne oeilteal', 'cinq_pieces.3': 'long trait sangles gris cinq colonne oeilteal', 'cinq_pieces.4': 'long trait sangles gris cinq colonne oeilteal', 'cinq_pieces.5': 'long trait sangles gris cinq colonne oeilteal', 'cinq_pieces.6': 'long trait sangles gris cinq colonne oeilteal', 'cinq_pieces.7': 'long trait sangles cinq colonne oeilteal tous mentions', 'cinq_pieces.8': 'long trait sangles cinq oeilteal tous', 'cinq_pieces.9': J6,
   // Étape 6 : les trois fichiers du kit (pas 1) deviennent trois cartes ; chaque carte s'ouvre sur son code (o_), la carte du pas est en avant (f_).
   'trois_formats.1': 'depart kit', 'trois_formats.2': 'depart formats',
   'trois_formats.3': 'depart formats o_docx f_docx', 'trois_formats.4': 'depart formats o_docx o_html f_html', 'trois_formats.5': 'depart formats o_docx o_html o_md f_md',
   'trois_formats.6': 'depart formats o_md raisons', 'trois_formats.7': 'depart formats o_md raisons so', 'trois_formats.8': 'depart formats o_md raisons de', 'trois_formats.9': 'depart formats o_md raisons ou',
   // Ordre du montage : brancher, plus petit harnais (identité), porte, ce qui part, six dossiers.
-  // Étape brancher_moteur : le dossier vide, ouvert au pas 5, reste affiché ; de 9 à 13, l'emplacement dont parle le pas reste net.
-  'brancher_moteur.1': 'T cases vide', 'brancher_moteur.2': 'T cases un vide', 'brancher_moteur.3': 'T cases un deux vide', 'brancher_moteur.4': 'T cases un deux trois vide', 'brancher_moteur.5': 'T cases un deux trois racine', 'brancher_moteur.6': 'T cases un deux trois racine', 'brancher_moteur.7': 'T cases un deux trois racine', 'brancher_moteur.8': 'T cases un deux trois racine repond', 'brancher_moteur.9': 'T cases un deux trois racine foc1', 'brancher_moteur.10': 'T cases un deux trois racine foc2', 'brancher_moteur.11': 'T cases un deux trois racine foc2', 'brancher_moteur.12': 'T cases un deux trois racine foc3', 'brancher_moteur.13': 'T cases un deux trois racine foc3',
-  'plus_petit_harnais.1': 'M demande', 'plus_petit_harnais.2': 'M demande reponse doute', 'plus_petit_harnais.3': 'O racine conv points', 'plus_petit_harnais.4': 'O racine points memo11', 'plus_petit_harnais.5': E8 + ' points memo11 ecrit', 'plus_petit_harnais.6': E8 + ' classe', 'plus_petit_harnais.7': E8 + ' classe', 'plus_petit_harnais.8': 'M demande reponse doute fichier', 'plus_petit_harnais.9': 'M demande reponse fichier ajuste', 'plus_petit_harnais.10': 'M doc eteint disque', 'plus_petit_harnais.11': 'M doc eteint disque appel', 'plus_petit_harnais.12': E8 + ' tout designe attendu', 'plus_petit_harnais.13': E8 + ' points memo11',
+  // Étape brancher_moteur : le dossier vide, ouvert au pas 6, reste affiché ; au pas 5 et de 11 à 14, l'emplacement dont parle le pas reste net.
+  'brancher_moteur.1': 'T cases vide', 'brancher_moteur.2': 'T cases un vide', 'brancher_moteur.3': 'T cases un deux vide', 'brancher_moteur.4': 'T cases un deux trois vide', 'brancher_moteur.5': 'T cases un deux trois vide foc1', 'brancher_moteur.6': 'T cases un deux trois racine', 'brancher_moteur.7': 'T cases un deux trois racine', 'brancher_moteur.8': 'T cases un deux trois racine', 'brancher_moteur.9': 'T cases un deux trois racine repond', 'brancher_moteur.10': 'T cases un deux trois racine', 'brancher_moteur.11': 'T cases un deux trois racine foc2', 'brancher_moteur.12': 'T cases un deux trois racine foc2', 'brancher_moteur.13': 'T cases un deux trois racine foc3', 'brancher_moteur.14': 'T cases un deux trois racine foc3',
+  'plus_petit_harnais.1': 'M demande', 'plus_petit_harnais.2': 'M demande reponse doute', 'plus_petit_harnais.3': 'O racine conv points', 'plus_petit_harnais.4': E8 + ' points ecrit', 'plus_petit_harnais.5': E8 + ' classe', 'plus_petit_harnais.6': E8 + ' classe', 'plus_petit_harnais.7': 'M demande reponse doute fichier', 'plus_petit_harnais.8': 'M demande reponse fichier ajuste', 'plus_petit_harnais.9': 'M doc eteint disque', 'plus_petit_harnais.10': 'M doc eteint disque appel', 'plus_petit_harnais.11': E8 + ' tout designe attendu', 'plus_petit_harnais.12': E8 + ' points',
   'porte_dossier.1': D12, 'porte_dossier.2': D12 + ' tout designe', 'porte_dossier.3': D12 + ' tout plan', 'porte_dossier.4': T12, 'porte_dossier.5': T12, 'porte_dossier.6': T12 + ' claude', 'porte_dossier.7': T12 + ' claude', 'porte_dossier.8': T12 + ' claude',
   'ce_qui_part.1': F11 + ' question', 'ce_qui_part.2': 'N', 'ce_qui_part.3': 'N fournisseur', 'ce_qui_part.4': 'N fournisseur envoi', 'ce_qui_part.5': 'N fournisseur envoi range', 'ce_qui_part.6': 'N fournisseur envoi range loin fiche', 'ce_qui_part.7': 'N fournisseur envoi range loin fiche interdits', 'ce_qui_part.8': 'R',
   'six_dossiers.1': 'K photo ' + F11, 'six_dossiers.2': K10 + ' ' + F11, 'six_dossiers.3': K10 + ' petit donne ' + F11, 'six_dossiers.4': D10 + ' deroule', 'six_dossiers.5': D10 + ' noms3 neuf3', 'six_dossiers.6': D10 + ' noms6 neuf6', 'six_dossiers.7': S10 + ' deplie', 'six_dossiers.8': S10 + ' melange', 'six_dossiers.9': S10 + ' pile', 'six_dossiers.10': S10 + ' pile permission', 'six_dossiers.11': S10 + ' pile premiers',
@@ -1669,17 +1646,16 @@ const SCENES = parCle({
 const INVERSE = N('fenetre_remplie');
 const LARGE = id => Number(id.split('.')[0]) > N('trois_formats') && /(^| )[NCH]( |$)/.test(SCENES[id] || '');
 const AVOUS = parCle({
-  'memoire_chatbot.4': {titre: true},
-  'brancher_moteur.5': {titre: true}, 'brancher_moteur.6': {}, 'brancher_moteur.7': {},
-  'brancher_moteur.8': {dire: true, coche: "C'est fait, mon agent m'a répondu"},
+  'brancher_moteur.6': {titre: true}, 'brancher_moteur.7': {}, 'brancher_moteur.8': {},
+  'brancher_moteur.9': {dire: true, coche: "C'est fait, mon agent m'a répondu"},
   // « Si ce n'est pas encore fait » : les commandes d'installation, en référence.
-  'brancher_moteur.9': {}, 'brancher_moteur.10': {}, 'brancher_moteur.11': {}, 'brancher_moteur.12': {}, 'brancher_moteur.13': {},
-  'plus_petit_harnais.7': {
+  'brancher_moteur.10': {}, 'brancher_moteur.11': {}, 'brancher_moteur.12': {}, 'brancher_moteur.13': {}, 'brancher_moteur.14': {},
+  'plus_petit_harnais.6': {
     titre: true,
     boutons: [{texte: 'Copier le prompt 01', fichier: '01_identite_persona.md'}],
     coche: "C'est fait, mon agent a écrit mes deux fichiers",
   },
-  'plus_petit_harnais.8': {dire: true},
+  'plus_petit_harnais.7': {dire: true},
   'six_dossiers.11': {
     titre: true,
     boutons: [{texte: 'Copier le prompt 04', fichier: '04_architecture.md'}, {texte: 'Copier le prompt 05', fichier: '05_productions_cours_vibe_coding.md'}],
@@ -2388,13 +2364,13 @@ function jouer(id) {
   document.querySelectorAll('.cible mark').forEach(m => m.classList.toggle('trace', rang(id) >= rang(m.closest('.cible').dataset.pas)));
   document.body.classList.toggle('avant', n === 0);
   document.body.classList.toggle('sans-longe', id === '0.1' || id === '0.2');
-  document.body.classList.toggle('entree', n < N('memoire_chatbot'));
+  document.body.classList.toggle('entree', n < N('cheval'));
   document.body.classList.toggle('regime-bas', n >= N('trois_formats'));
   document.querySelector('.bas').classList.toggle('large', LARGE(id));
   document.querySelector('.bas').classList.toggle('inverse', n >= INVERSE);
   document.body.classList.toggle('coin-gauche', n >= INVERSE);
   document.body.classList.toggle('sans-coin', LARGE(id));
-  document.body.classList.toggle('compteur', n > N('brancher_moteur') || (n === N('brancher_moteur') && k >= 5));
+  document.body.classList.toggle('compteur', n > N('brancher_moteur') || (n === N('brancher_moteur') && k >= 6));
 }
 
 // La fin de page vient elle aussi du montage : les mentions du pied de page.
@@ -2490,7 +2466,7 @@ const etat = Object.assign({sys: '', agent: '', faites: []}, (() => { try { retu
 const garder = () => { try { localStorage.setItem(MEMOIRE, JSON.stringify(etat)); } catch (e) { /* sans mémoire, la page marche quand même */ } };
 
 // Étape 8. Le sélecteur ne montre qu'une commande à la fois ; les autres restent dans la page.
-// Les noms de lancement, au pas brancher_moteur.7, suivent l'ordre des agents.
+// Les noms de lancement, au pas brancher_moteur.8, suivent l'ordre des agents.
 document.querySelectorAll('.bas .etape').forEach(bloc => {
   const cmds = [...bloc.querySelectorAll('.cmd')];
   if (!cmds.length) return;
@@ -2499,7 +2475,7 @@ document.querySelectorAll('.bas .etape').forEach(bloc => {
   cmds[0].insertAdjacentHTML('beforebegin', '<div class="choix">' + rang('sys', SYS, 'Votre système')
     + (cmds.some(c => c.dataset.agent) ? rang('agent', AGENTS_IA, 'Votre agent IA') : '') + '</div>');
 });
-document.querySelectorAll(`[data-pas="${ID('brancher_moteur.7')}"] code`).forEach((c, i) => { c.dataset.agent = [...AGENTS_IA.keys()][i] || ''; });
+document.querySelectorAll(`[data-pas="${ID('brancher_moteur.8')}"] code`).forEach((c, i) => { c.dataset.agent = [...AGENTS_IA.keys()][i] || ''; });
 // ce_qui_part, pas 8 : le régime de chaque agent, dans le même ordre, celui du participant mis en avant.
 const REGIMES = ['abonnement payant', 'compte gratuit limité', 'compte gratuit limité', 'compte gratuit limité'];
 $('regimes').innerHTML = '<div class="tete"><span>Octobre 2026</span></div>'
