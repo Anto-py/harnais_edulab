@@ -478,14 +478,14 @@ window.MONTAGE = [
    {
     "id": "7.7",
     "texte": [
-     "Puis reposez la demande du début, en désignant votre fichier : « Lis IDENTITE.md, puis propose-moi une accroche de dix minutes pour une formation sur l'IA. »"
+     "Imaginez maintenant que vous reposiez la demande du début, en désignant votre fichier : « Lis IDENTITE.md, puis propose-moi une accroche de dix minutes pour une formation sur l'IA. »"
     ],
-    "ecran": "Retour à la fenêtre de contexte du pas 2, la demande et sa réponse grise. Le fichier `IDENTITE.md` glisse dans le rectangle, au-dessus de la demande : trois lignes, chacune marquée d'un point sarcelle, orange ou jaune (mes thèmes et mes publics, une contrainte réelle, ce que ma mémoire savait de moi)."
+    "ecran": "Retour à la fenêtre de contexte du pas 2, la demande et sa réponse grise. Le fichier `IDENTITE.md` glisse dans le rectangle, au-dessus de la demande : trois lignes, chacune marquée d'un point sarcelle, orange ou jaune (mon métier, ce que je transmets et à quels publics, une contrainte réelle)."
    },
    {
     "id": "7.8",
     "texte": [
-     "Cette fois, le modèle <mark class=\"these\">n'a plus à deviner</mark>, et sa réponse s'ajuste à vous. Rien d'autre n'a changé."
+     "Cette fois, le modèle <mark class=\"these\">n'aurait plus à deviner</mark>, et sa réponse s'ajusterait à vous. Rien d'autre n'aurait changé."
     ],
     "ecran": "La carte de réponse se redessine : trois de ses lignes prennent la couleur du fichier. Les points d'interrogation ont disparu. Aucun texte de réponse n'est affiché."
    },
@@ -499,7 +499,7 @@ window.MONTAGE = [
    {
     "id": "7.10",
     "texte": [
-     "Vous avez pourtant dû lui dire de le lire. De lui-même, l'agent ne l'a pas ouvert.",
+     "Il aurait pourtant fallu lui dire de le lire : de lui-même, l'agent ne l'ouvre pas.",
      "Dans votre harnais, la mémoire sera mieux gérée que dans les harnais commerciaux : <mark class=\"these\">une mémoire n'est chargée que quand elle est utile</mark>. <code>IDENTITE.md</code> fait partie de celles qui le sont toujours."
     ],
     "ecran": "Le fichier reste sur son disque. Dans la fenêtre de contexte éteinte, un cadre en pointillé orange : « IDENTITE.md, lu seulement si vous le demandez »."
@@ -583,7 +583,7 @@ window.MONTAGE = [
    {
     "id": "8.8",
     "texte": [
-     "Puis vérifiez. Fermez le terminal par la corbeille, ouvrez-en un nouveau, relancez l'agent, et reposez la demande du début, sans rien désigner : « Propose-moi une accroche de dix minutes pour une formation sur l'IA. » La réponse <mark class=\"these\">s'ajuste encore</mark> : l'agent a lu <code>AGENTS.md</code>, qui lui a fait lire <code>IDENTITE.md</code>."
+     "Puis vérifiez. Fermez le terminal par la corbeille, ouvrez-en un nouveau, relancez l'agent, et posez-lui la demande de l'étape 7, sans rien désigner : « Propose-moi une accroche de dix minutes pour une formation sur l'IA. » La réponse <mark class=\"these\">s'ajuste à vous</mark>, sans que vous ayez nommé aucun fichier : l'agent a lu <code>AGENTS.md</code>, qui lui a fait lire <code>IDENTITE.md</code>."
     ],
     "ecran": "Le dossier reste, `AGENTS.md` en aplat sarcelle. Une case à cocher : « c'est fait, il m'a répondu sans que je désigne le fichier ». Cochée, elle trace le bois de bricole sur le cheval du coin, et le compteur avance d'une pièce."
    }
