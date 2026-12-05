@@ -312,7 +312,7 @@ window.MONTAGE = [
     "texte": [
      "Qui transmettra vos fichiers au modèle ? Un programme. Il vous en faut trois, installés avant la journée."
     ],
-    "ecran": "La carte « Votre dossier », vide. Au-dessus, trois emplacements numérotés, empilés, chacun avec son nom : l'éditeur de code, uv, l'agent IA. Image provisoire : à mettre en scène, porte 8."
+    "ecran": "La carte « Votre dossier », vide. Au-dessus, trois emplacements numérotés, empilés, encore vides et en pointillé ; chacun prend son nom au pas qui le présente : l'éditeur de code, uv, l'agent IA."
    },
    {
     "id": "7.2",
@@ -341,7 +341,7 @@ window.MONTAGE = [
     "texte": [
      "<strong>À vous.</strong> Ouvrez VSCodium. Dans le menu File, <mark class=\"geste\">cochez Auto Save</mark> : l'agent lit le fichier enregistré sur le disque, pas ce qui s'affiche à l'écran. Créez un dossier vide et ouvrez-le dans VSCodium. Pas dans un dossier qui se synchronise avec le cloud (OneDrive, Google Drive, Dropbox ou autre) : la synchronisation peut bloquer ou dupliquer des fichiers pendant que l'agent les écrit. La copie en ligne viendra par un autre chemin, à l'étape 25."
     ],
-    "ecran": "Première bande « À vous ». Dans la carte « Votre dossier », une seule ligne se pose : `mon_harnais/`, vide. Le cheval du coin, sans couleur depuis la fin de l'étape 6, reçoit son compteur : « 0 pièce sur 6 ». À mettre en scène, porte 8 (pas déplacé de l'ancienne étape 7)."
+    "ecran": "Première bande « À vous ». Dans la carte « Votre dossier », une seule ligne se pose : `mon_harnais/`, vide. Le cheval du coin, sans couleur depuis la fin de l'étape 6, reçoit son compteur : « 0 pièce sur 6 »."
    },
    {
     "id": "7.6",
@@ -362,7 +362,7 @@ window.MONTAGE = [
     "texte": [
      "Puis demandez-lui : « Que contient ce dossier ? ». Il vous répond qu'il est vide : c'est normal, vous allez le remplir. <mark class=\"these\">Le cheval est attelé</mark>."
     ],
-    "ecran": "Dans le terminal du troisième emplacement, le curseur s'efface et une réponse s'écrit. Une case à cocher : « c'est fait, mon agent m'a répondu ». Cochée, elle trace la bride et les œillères sur le cheval du coin, en orange. Compteur : 1 pièce sur 6. Image provisoire : les trois traits de réponse sont ceux de l'ancien test sur `AGENTS.md` ; à mettre en scène, porte 8 (un dossier vide)."
+    "ecran": "Dans le terminal du troisième emplacement, le curseur s'efface et trois traits de réponse s'écrivent. Une case à cocher : « c'est fait, mon agent m'a répondu ». Cochée, elle trace la bride et les œillères sur le cheval du coin, en orange. Compteur : 1 pièce sur 6."
    },
    {
     "id": "7.9",
@@ -471,7 +471,7 @@ window.MONTAGE = [
     "texte": [
      "Ce fichier, vous allez l'écrire avec l'agent. Combien de fois avez-vous réexpliqué votre contexte à un chatbot qui l'avait oublié ? Ici, <mark class=\"these\">vous le dites une fois</mark>. L'agent vous pose quatre questions, une à la fois : votre métier et vos publics, une contrainte réelle de votre travail, la façon dont vous voulez être aidé, et ce que la mémoire de votre chatbot savait de vous."
     ],
-    "ecran": "Au-dessus du dossier, la fenêtre d'un chatbot. La même bande, « mon contexte », y est posée trois fois de suite ; chacune pâlit sitôt posée. Puis quatre points numérotés : les trois premiers se remplissent, le quatrième, « mémoire », reste gris. Image provisoire, reprise de l'ancienne étape 11, pas 1 : à mettre en scène, porte 8 (les quatre points, à joindre à la bande)."
+    "ecran": "Au-dessus du dossier, encore vide, la fenêtre d'un chatbot. La même bande, « mon contexte », y est posée trois fois de suite ; chacune pâlit sitôt posée. Puis le chatbot s'efface et quatre points numérotés prennent sa place : les trois premiers se remplissent, le quatrième, « mémoire », reste gris."
    },
    {
     "id": "8.4",
@@ -506,7 +506,7 @@ window.MONTAGE = [
     "texte": [
      "Puis reposez la demande du début, en désignant votre fichier : « Lis IDENTITE.md, puis propose-moi une accroche de dix minutes pour une formation sur l'IA. »"
     ],
-    "ecran": "Retour à la fenêtre de contexte du pas 2, la demande et sa réponse grise. Un fichier glisse dans le rectangle, au-dessus de la demande. Image provisoire : le fichier porte encore les trois lignes de l'ancien exemple ; à mettre en scène, porte 8 (le fichier devient `IDENTITE.md`)."
+    "ecran": "Retour à la fenêtre de contexte du pas 2, la demande et sa réponse grise. Le fichier `IDENTITE.md` glisse dans le rectangle, au-dessus de la demande : trois lignes, chacune marquée d'un point sarcelle, orange ou jaune (mes thèmes et mes publics, une contrainte réelle, ce que ma mémoire savait de moi)."
    },
    {
     "id": "8.9",
@@ -520,7 +520,7 @@ window.MONTAGE = [
     "texte": [
      "Ce fichier est persistant. La conversation s'efface, lui <mark class=\"these\">reste sur votre disque</mark>. Un harnais à soi commence là."
     ],
-    "ecran": "Le rectangle de la conversation se vide et s'éteint. Le fichier reste, posé sur un disque dessiné au trait."
+    "ecran": "Le rectangle de la conversation se vide et s'éteint. Le fichier reste, posé sur un disque dessiné au trait : `IDENTITE.md`, son titre, deux lignes et une troisième, « (à compléter) »."
    },
    {
     "id": "8.11",
@@ -528,14 +528,14 @@ window.MONTAGE = [
      "Vous avez pourtant dû lui dire de le lire. De lui-même, l'agent ne l'a pas ouvert.",
      "Dans votre harnais, la mémoire sera mieux gérée que dans les harnais commerciaux : <mark class=\"these\">une mémoire n'est chargée que quand elle est utile</mark>. <code>IDENTITE.md</code> fait partie de celles qui le sont toujours."
     ],
-    "ecran": "Le fichier sur son disque reste. Image provisoire : à mettre en scène, porte 8."
+    "ecran": "Le fichier reste sur son disque. Dans la fenêtre de contexte éteinte, un cadre en pointillé orange : « IDENTITE.md, lu seulement si vous le demandez »."
    },
    {
     "id": "8.12",
     "texte": [
      "Reste à le faire lire à chaque conversation, sans avoir à le demander. C'est le rôle d'un troisième fichier, le seul que l'agent ouvre toujours de lui-même : <code>AGENTS.md</code>."
     ],
-    "ecran": "Le dossier revient, avec `IDENTITE.md` et `PERSONA.md` sous la racine, en fond sarcelle léger, mention « désigné par AGENTS.md » en orange. Image provisoire : à mettre en scène, porte 8 (la ligne `AGENTS.md` attendue, en pointillé)."
+    "ecran": "Le dossier revient, avec `IDENTITE.md` et `PERSONA.md` sous la racine, en fond sarcelle léger, mention « désigné par AGENTS.md » en orange. Au-dessus d'eux, la ligne `AGENTS.md` attendue, grise et en pointillé, mention « à écrire, étape 9 »."
    },
    {
     "id": "8.13",
@@ -562,7 +562,7 @@ window.MONTAGE = [
     "texte": [
      "Comment l'agent saura-t-il lire ces deux fichiers sans qu'on le lui demande ? Par un troisième, <code>AGENTS.md</code>. C'est la <mark class=\"these\">porte du dossier</mark> : l'agent le lit avant d'agir, à chaque conversation."
     ],
-    "ecran": "Dans le dossier, la ligne `AGENTS.md` apparaît en aplat sarcelle, mention « lu d'abord », au-dessus d'`IDENTITE.md` et de `PERSONA.md`. Image provisoire : les six sous-dossiers, pas encore créés, s'affichent déjà ; à mettre en scène, porte 8 (ils restent absents jusqu'à l'étape 11)."
+    "ecran": "Dans le dossier, la ligne `AGENTS.md` apparaît en aplat sarcelle, mention « lu d'abord », au-dessus d'`IDENTITE.md` et de `PERSONA.md`. Les six sous-dossiers restent absents jusqu'à l'étape 11."
    },
    {
     "id": "9.2",
@@ -576,7 +576,7 @@ window.MONTAGE = [
     "texte": [
      "Il y trouve deux choses. Le chemin de vos deux fichiers, à lire tout de suite : <code>IDENTITE.md</code> et <code>PERSONA.md</code> sont chargés avec lui, à chaque conversation. Et le plan des six dossiers, que vous créerez à l'étape 11."
     ],
-    "ecran": "`IDENTITE.md` et `PERSONA.md` gardent leur fond sarcelle léger, mention « tout de suite ». Les filets des six sous-dossiers passent à l'orange le temps du pas."
+    "ecran": "`IDENTITE.md` et `PERSONA.md` gardent leur fond sarcelle léger, mention « tout de suite ». Les six sous-dossiers, pas encore créés, apparaissent pâles le temps du pas : le plan."
    },
    {
     "id": "9.4",
@@ -611,7 +611,7 @@ window.MONTAGE = [
     "texte": [
      "Puis vérifiez. Fermez le terminal par la corbeille, ouvrez-en un nouveau, relancez l'agent, et reposez la demande du début, sans rien désigner : « Propose-moi une accroche de dix minutes pour une formation sur l'IA. » La réponse <mark class=\"these\">s'ajuste encore</mark> : l'agent a lu <code>AGENTS.md</code>, qui lui a fait lire <code>IDENTITE.md</code>."
     ],
-    "ecran": "Le dossier reste, `AGENTS.md` en aplat sarcelle. Une case à cocher : « c'est fait, il m'a répondu sans que je désigne le fichier ». Cochée, elle trace le bois de bricole sur le cheval du coin, et le compteur avance d'une pièce. À mettre en scène, porte 8."
+    "ecran": "Le dossier reste, `AGENTS.md` en aplat sarcelle. Une case à cocher : « c'est fait, il m'a répondu sans que je désigne le fichier ». Cochée, elle trace le bois de bricole sur le cheval du coin, et le compteur avance d'une pièce."
    }
   ]
  },
@@ -626,7 +626,7 @@ window.MONTAGE = [
     "texte": [
      "Vous venez de confier à l'agent qui vous êtes. Une question, alors. Où va le texte de vos fichiers ?"
     ],
-    "ecran": "Le dossier `mon_harnais/` dans sa carte. Un point d'interrogation orange au-dessus. Image provisoire : le dossier n'y montre pas encore ses trois fichiers ; à mettre en scène, porte 8."
+    "ecran": "Le dossier `mon_harnais/` dans sa carte, avec ses fichiers : `CLAUDE.md`, `AGENTS.md`, `IDENTITE.md`, `PERSONA.md`. Un point d'interrogation orange au-dessus."
    },
    {
     "id": "10.2",
@@ -705,14 +705,14 @@ window.MONTAGE = [
     "texte": [
      "Votre agent est dans la situation de Leonard : <mark class=\"these\">à chaque conversation, il repart de zéro</mark>. Ses photos, vous les lui avez déjà données : <code>AGENTS.md</code>, qui lui dit ce qui se trouve où. Restent ses notes et ses tatouages, que les étapes 12 et 13 vont lui donner. Il leur faut d'abord une place."
     ],
-    "ecran": "Le polaroïd s'étiquette « AGENTS.md », déjà donné (à mettre en scène, porte 8). Les trois objets rétrécissent et se rangent en petit, en attente, au-dessus de la carte du dossier, qui remonte vers eux."
+    "ecran": "Dans la marge blanche du polaroïd s'écrit « AGENTS.md » : déjà donné. Les trois objets rétrécissent et se rangent en petit, en attente, au-dessus de la carte du dossier, qui remonte vers eux."
    },
    {
     "id": "11.4",
     "texte": [
      "Comment ranger ce dossier ? En six sous-dossiers, numérotés dans l'ordre où le travail circule."
     ],
-    "ecran": "Dans le dossier, six lignes de sous-dossiers apparaissent, vides et grises, numérotées de 1 à 6."
+    "ecran": "Dans le dossier, sous ses quatre fichiers, six lignes de sous-dossiers apparaissent, vides et grises, numérotées de 1 à 6."
    },
    {
     "id": "11.5",

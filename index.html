@@ -291,6 +291,13 @@ body.coin-gauche .coin{right:calc(100vw - 176px)}
 .m-doc .fich7{opacity:0;transform:translate(60px,250px)}
 .fich7 rect{fill:#fbfaf5;stroke:var(--teal);stroke-width:2}
 .fich7 text{font:600 15px Inter,sans-serif;fill:var(--ink)}
+.fich7 text.nom7{font:600 13px 'JetBrains Mono',ui-monospace,Menlo,monospace;fill:var(--teal-sombre)}
+/* plus_petit_harnais, pas 11 : IDENTITE.md n'entre dans la fenêtre que si on le demande. */
+.appel7{opacity:0;transition:opacity .5s}
+.m-appel .appel7{opacity:1;transition-delay:.4s}
+.appel7 rect{fill:none;stroke:var(--orange);stroke-width:2;stroke-dasharray:7 5}
+.appel7 text{font:600 15px Inter,sans-serif;fill:#B8431A;text-anchor:middle}
+.appel7 text.n{font:600 15px 'JetBrains Mono',ui-monospace,Menlo,monospace;fill:var(--teal-sombre)}
 .pa{fill:var(--teal)}.pb{fill:var(--orange)}.pc{fill:var(--jaune)}
 .doc7{transform:translate(0,-180px) scale(.8);transform-origin:240px 400px}
 .m-doc .doc7{opacity:1;transform:none;transition-delay:.3s}
@@ -344,6 +351,14 @@ body.coin-gauche .coin{right:calc(100vw - 176px)}
 .d-remplace .bloc11 > .l-tout:first-of-type .note::after{content:'+ vos trois lignes';font-size:11px;color:var(--orange)}
 /* plus_petit_harnais : la racine et ses seuls fichiers, avant les sous-dossiers. */
 .d-seuls .ligne.sous:not(.l-tout),.d-seuls .arche{display:none}
+/* plus_petit_harnais, pas 12 : AGENTS.md attendu, en pointillé, avant d'être écrit à l'étape 9. */
+.dossier.d-seuls.d-attendu .ligne.sous.l-agents{display:flex;opacity:1;transform:none;color:var(--gris);outline:1.5px dashed var(--orange);outline-offset:-2px;animation:pose .5s ease .6s both}
+.d-attendu .l-agents .note{opacity:1;font-size:0}
+.d-attendu .l-agents .note::after{content:'à écrire, étape 9';font-size:11px;color:#B8431A;text-transform:none;letter-spacing:0}
+/* porte_dossier et ce_qui_part : les six sous-dossiers n'existent pas encore ; au pas 9.3, ils ne sont qu'un plan. */
+.d-sansdos .l-plan,.d-sansdos .l-sub{display:none}
+.d-sansdos:not(.d-besoin) .l-besoin{display:none}
+.d-sansdos.d-plan .l-plan{display:flex;opacity:.45}
 /* Le dossier fait à la main, mon_harnais/ et son AGENTS.md : plus utilisé depuis que le prompt 01 écrit le premier fichier. */
 .d-monagents .ligne.sous:not(.l-agents),.d-monagents .arche,.d-monagents .l-agents .note,.d-monagents .l-agents .mem{display:none}
 .d-monagents .ligne{animation:pose .6s ease .3s both}
@@ -419,7 +434,11 @@ code.choisi{background:var(--jaune);font-weight:600}
 .leg{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;fill:var(--gris);opacity:0;transition:opacity .5s}
 .memo.k-legendes .leg{opacity:1;transition-delay:calc(.5s + var(--i) * .8s)}
 .memo.k-petit .leg{opacity:0;transition-delay:0s}
-.d-dix .l-claude,.d-dix .l-agents,.d-dix .l-tout,.d-dix .l-besoin,.d-dix .arche{display:none}
+/* Étape six_dossiers : les fichiers écrits aux étapes 8 et 9 restent ; seules les lignes « au besoin » partent. */
+.d-dix .l-besoin{display:none}
+.d-dix .l-tout .pic{opacity:1}
+.legende10{font:600 19px 'JetBrains Mono',ui-monospace,Menlo,monospace;fill:var(--ink);opacity:0;transition:opacity .5s}
+.memo.k-donne .legende10{opacity:1;transition-delay:1s}
 .d-deroule .l-plan{animation:pose .5s ease calc(.2s + var(--i) * .15s) both}
 .d-dix .l-plan{color:var(--gris);transition:color .5s,box-shadow .5s;transition-delay:calc(.2s + var(--j) * .8s)}
 .d-dix .l-plan .suite{color:transparent;background:#d9dcd8;border-radius:3px;transition:color .5s,background .5s;transition-delay:calc(.2s + var(--j) * .8s)}
@@ -478,6 +497,13 @@ code.choisi{background:var(--jaune);font-weight:600}
 .mot11{font:600 14px Inter,sans-serif;fill:var(--teal-sombre);text-anchor:middle}
 .fil11{stroke:var(--teal);stroke-width:1.5}
 .o-points .mot11,.o-points .fil11{opacity:1;transition-delay:calc(.6s + var(--i) * .35s)}
+/* plus_petit_harnais, pas 3 : le chatbot oublie trois fois, puis les quatre questions prennent sa place, la quatrième encore grise. */
+@keyframes efface{to{opacity:0}}
+@keyframes apparait{from{opacity:0}to{opacity:1}}
+.o-conv.o-points .s-conv{animation:efface .5s ease 5.2s forwards}
+.o-conv.o-points .s-points{animation:apparait .5s ease 5.6s both}
+.o-conv.o-points .q11:not(.q4) circle,.o-conv.o-points .q11:not(.q4) .num11{transition-delay:calc(6s + var(--i) * .35s)}
+.o-conv.o-points .mot11,.o-conv.o-points .fil11{transition-delay:calc(6.2s + var(--i) * .35s)}
 .o-classe .t11{opacity:1;transition-delay:calc(.2s + var(--i) * .12s)}
 .o-classe .badge11{opacity:1;transition-delay:1.3s}
 .barre11{fill:none;stroke:var(--orange);stroke-width:5;stroke-linecap:round;stroke-dasharray:1 1.3;stroke-dashoffset:1.15}
@@ -1238,22 +1264,23 @@ body.compteur .coin .tete span:last-child{opacity:1}
   <div class="pas" id="pas-bas"></div>
   <div class="cadre" id="cadre-bas">
     <div class="mini" id="mini">
-      <svg id="mini7" viewBox="0 0 480 600" role="img" aria-label="La fenêtre de contexte du modèle : une demande, puis un fichier de trois lignes qui change la réponse et qui reste sur le disque">
+      <svg id="mini7" viewBox="0 0 480 600" role="img" aria-label="La fenêtre de contexte du modèle : une demande, puis le fichier IDENTITE.md, qui change la réponse et qui reste sur le disque">
         <text class="lab7 lab-ctx" x="10" y="20">La fenêtre de contexte</text>
         <rect class="ctx7" x="10" y="30" width="460" height="196" rx="3"/>
         <g class="dem7"><rect x="24" y="140" width="432" height="72" rx="2"/><text><tspan id="dem7a" x="38" y="170"></tspan><tspan id="dem7b" x="38" y="196"></tspan></text></g>
-        <g class="fich7"><rect x="0" y="0" width="432" height="84" rx="3"/>
-          <circle class="pa" cx="18" cy="21" r="5"/><text x="34" y="26">enseignants en formation continue</text>
-          <circle class="pb" cx="18" cy="45" r="5"/><text x="34" y="50">déjà un chatbot, sans méthode</text>
-          <circle class="pc" cx="18" cy="69" r="5"/><text x="34" y="74">chacun son ordinateur portable</text></g>
+        <g class="fich7"><rect x="0" y="0" width="432" height="84" rx="3"/><text class="nom7" x="420" y="22" text-anchor="end">IDENTITE.md</text>
+          <circle class="pa" cx="18" cy="21" r="5"/><text x="34" y="26">mes thèmes, mes publics</text>
+          <circle class="pb" cx="18" cy="45" r="5"/><text x="34" y="50">une contrainte réelle</text>
+          <circle class="pc" cx="18" cy="69" r="5"/><text x="34" y="74">ce que ma mémoire savait de moi</text></g>
+        <g class="appel7"><rect x="24" y="44" width="432" height="84" rx="3"/><text class="n" x="240" y="80">IDENTITE.md</text><text x="240" y="106">lu seulement si vous le demandez</text></g>
         <g class="rep7"><text class="lab7" x="10" y="258">La réponse du modèle</text><rect class="carte7" x="10" y="268" width="310" height="176" rx="3"/>
           <rect class="lr" x="28" y="288" width="260" height="12" rx="2"/><rect class="lr a" x="28" y="312" width="230" height="12" rx="2"/><rect class="lr b" x="28" y="336" width="268" height="12" rx="2"/><rect class="lr" x="28" y="360" width="200" height="12" rx="2"/><rect class="lr c" x="28" y="384" width="250" height="12" rx="2"/><rect class="lr" x="28" y="408" width="150" height="12" rx="2"/></g>
         <g class="doute7"><g><text class="q" x="345" y="340">?</text><text class="quoi" x="378" y="334">le public</text></g><g><text class="q" x="345" y="420">?</text><text class="quoi" x="378" y="414">la salle</text></g></g>
         <g class="disque7"><path d="M40,520 v22 a200,30 0 0 0 400,0 v-22"/><ellipse cx="240" cy="520" rx="200" ry="30"/><text class="lab7" x="240" y="594" text-anchor="middle">votre disque</text></g>
         <g class="doc7"><rect class="sur7" x="64" y="268" width="112" height="26" rx="2"/>
-          <text class="nom nom-m" x="70" y="288">mon_public.md</text><text class="nom nom-a" x="70" y="288">AGENTS.md</text>
+          <text class="nom nom-m" x="70" y="288">IDENTITE.md</text><text class="nom nom-a" x="70" y="288">AGENTS.md</text>
           <path class="feuille" d="M70,300 h300 l40,40 v160 h-340 z M370,300 v40 h40"/>
-          <text class="h" x="94" y="350"># Mon public</text><text x="94" y="388">- enseignants en formation</text><text x="94" y="416">- chatbot sans méthode</text><text x="94" y="444">- chacun son portable</text></g>
+          <text class="h" x="94" y="350"># Identité</text><text x="94" y="388">- mes thèmes, mes publics</text><text x="94" y="416">- une contrainte réelle</text><text x="94" y="444">- (à compléter)</text></g>
       </svg>
     </div>
     <div class="q9" aria-hidden="true">?</div>
@@ -1479,7 +1506,8 @@ body.compteur .coin .tete span:last-child{opacity:1}
     </div>
     <svg id="mini10" class="memo" viewBox="0 0 480 196" role="img" aria-label="Les trois supports de Leonard dans Memento : une photo Polaroid, une note écrite à la main, un tatouage">
       <g transform="translate(14,14) rotate(-5 65 75)"><g class="obj o-photo"><rect width="130" height="150" fill="#fdfcf8"/><rect x="10" y="10" width="110" height="102" fill="#0B4E4E"/>
-        <g fill="none" stroke="#F2EFE6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="65" cy="50" r="14"/><path d="M33,112 C33,84 48,72 65,72 C82,72 97,84 97,112"/></g></g></g>
+        <g fill="none" stroke="#F2EFE6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="65" cy="50" r="14"/><path d="M33,112 C33,84 48,72 65,72 C82,72 97,84 97,112"/></g>
+        <text class="legende10" x="65" y="138" text-anchor="middle">AGENTS.md</text></g></g>
       <g transform="translate(164,22) rotate(3 62 62)"><g class="obj o-note"><rect width="124" height="124" fill="#f6e9c3"/>
         <path class="griffe" d="M14,30 c8,-9 14,7 22,0 s14,-8 22,0 s16,6 26,-2 M14,54 c10,-8 16,8 26,0 s18,-6 28,2 M14,78 c8,-8 18,6 26,0 s12,-8 20,-2 s14,4 24,-2 M14,102 c10,-6 18,6 30,0"/></g></g>
       <g transform="translate(300,20)"><g class="obj o-bras"><path style="fill:#fbfaf5" d="M62,0 C62,12 54,18 34,24 C14,30 4,40 4,60 L8,150 L162,150 L166,60 C166,40 156,30 136,24 C116,18 108,12 108,0 Z"/>
@@ -1582,11 +1610,12 @@ const BAS = window.MONTAGE.filter(e => e.n > N('trois_formats')).map(e => ({n: e
 // À l'étape 6, le cheval garde le harnais sarcelle de la fin de l'étape 5, sous l'étiquette.
 const H6 = 'long trait sangles cinq oeilteal tous etiq', J6 = H6 + ' recul mur';
 // À l'étape 10, les trois supports de Leonard restent rangés en petit ; S10 est le dossier une fois nommé.
-const K10 = 'K photo note encre legendes', D10 = K10 + ' petit dix', S10 = D10 + ' noms6 icones sous';
+// Les fichiers écrits aux étapes 8 et 9 y restent (F11) ; le polaroïd porte la légende AGENTS.md dès le pas 3.
+const F11 = 'agents claude icones sansdos', K10 = 'K photo note encre legendes', D10 = K10 + ' petit donne dix agents claude', S10 = D10 + ' noms6 icones sous';
 // À plus_petit_harnais, le dossier n'a pas encore de sous-dossiers ; IDENTITE.md et PERSONA.md s'y ajoutent au pas 5.
 const D8 = 'O seuls', E8 = D8 + ' onze';
 // À l'étape 12, il garde ses pictogrammes et ses filets ; CLAUDE.md n'y prend sa ligne qu'au pas 10.
-const D12 = 'douze icones agents', T12 = D12 + ' tout besoin';
+const D12 = 'douze icones agents sansdos', T12 = D12 + ' tout besoin';
 // À l'étape 13, les trois lignes « au besoin » laissent la place à la skill, dépliée sous 4.automatisations/.
 // Du pas 3 au pas 8, le parcours puis le partage prennent la colonne, comme la fenêtre à l'étape 12.
 const D13 = 'douze icones agents claude treize', P13 = 'P trait reperes';
@@ -1611,10 +1640,10 @@ const SCENES = parCle({
   // Ordre du montage : brancher, plus petit harnais (identité), porte, ce qui part, six dossiers.
   // Étape brancher_moteur : le dossier vide, ouvert au pas 5, reste affiché ; de 9 à 13, l'emplacement dont parle le pas reste net.
   'brancher_moteur.1': 'T cases vide', 'brancher_moteur.2': 'T cases un vide', 'brancher_moteur.3': 'T cases un deux vide', 'brancher_moteur.4': 'T cases un deux trois vide', 'brancher_moteur.5': 'T cases un deux trois racine', 'brancher_moteur.6': 'T cases un deux trois racine', 'brancher_moteur.7': 'T cases un deux trois racine', 'brancher_moteur.8': 'T cases un deux trois racine repond', 'brancher_moteur.9': 'T cases un deux trois racine foc1', 'brancher_moteur.10': 'T cases un deux trois racine foc2', 'brancher_moteur.11': 'T cases un deux trois racine foc2', 'brancher_moteur.12': 'T cases un deux trois racine foc3', 'brancher_moteur.13': 'T cases un deux trois racine foc3',
-  'plus_petit_harnais.1': 'M demande', 'plus_petit_harnais.2': 'M demande reponse doute', 'plus_petit_harnais.3': D8 + ' conv', 'plus_petit_harnais.4': D8 + ' points memo11', 'plus_petit_harnais.5': E8 + ' points memo11 ecrit', 'plus_petit_harnais.6': E8 + ' classe', 'plus_petit_harnais.7': E8 + ' classe', 'plus_petit_harnais.8': 'M demande reponse doute fichier', 'plus_petit_harnais.9': 'M demande reponse fichier ajuste', 'plus_petit_harnais.10': 'M doc eteint disque', 'plus_petit_harnais.11': 'M doc eteint disque', 'plus_petit_harnais.12': E8 + ' tout designe', 'plus_petit_harnais.13': E8 + ' points memo11',
+  'plus_petit_harnais.1': 'M demande', 'plus_petit_harnais.2': 'M demande reponse doute', 'plus_petit_harnais.3': 'O racine conv points', 'plus_petit_harnais.4': 'O racine points memo11', 'plus_petit_harnais.5': E8 + ' points memo11 ecrit', 'plus_petit_harnais.6': E8 + ' classe', 'plus_petit_harnais.7': E8 + ' classe', 'plus_petit_harnais.8': 'M demande reponse doute fichier', 'plus_petit_harnais.9': 'M demande reponse fichier ajuste', 'plus_petit_harnais.10': 'M doc eteint disque', 'plus_petit_harnais.11': 'M doc eteint disque appel', 'plus_petit_harnais.12': E8 + ' tout designe attendu', 'plus_petit_harnais.13': E8 + ' points memo11',
   'porte_dossier.1': D12, 'porte_dossier.2': D12 + ' tout designe', 'porte_dossier.3': D12 + ' tout plan', 'porte_dossier.4': T12, 'porte_dossier.5': T12, 'porte_dossier.6': T12 + ' claude', 'porte_dossier.7': T12 + ' claude', 'porte_dossier.8': T12 + ' claude',
-  'ce_qui_part.1': 'racine question', 'ce_qui_part.2': 'N', 'ce_qui_part.3': 'N fournisseur', 'ce_qui_part.4': 'N fournisseur envoi', 'ce_qui_part.5': 'N fournisseur envoi range', 'ce_qui_part.6': 'N fournisseur envoi range loin fiche', 'ce_qui_part.7': 'N fournisseur envoi range loin fiche interdits', 'ce_qui_part.8': 'R',
-  'six_dossiers.1': 'K racine photo', 'six_dossiers.2': K10 + ' racine', 'six_dossiers.3': K10 + ' racine petit', 'six_dossiers.4': D10 + ' deroule', 'six_dossiers.5': D10 + ' noms3 neuf3', 'six_dossiers.6': D10 + ' noms6 neuf6', 'six_dossiers.7': S10 + ' deplie', 'six_dossiers.8': S10 + ' melange', 'six_dossiers.9': S10 + ' pile', 'six_dossiers.10': S10 + ' pile permission', 'six_dossiers.11': S10 + ' pile premiers',
+  'ce_qui_part.1': F11 + ' question', 'ce_qui_part.2': 'N', 'ce_qui_part.3': 'N fournisseur', 'ce_qui_part.4': 'N fournisseur envoi', 'ce_qui_part.5': 'N fournisseur envoi range', 'ce_qui_part.6': 'N fournisseur envoi range loin fiche', 'ce_qui_part.7': 'N fournisseur envoi range loin fiche interdits', 'ce_qui_part.8': 'R',
+  'six_dossiers.1': 'K photo ' + F11, 'six_dossiers.2': K10 + ' ' + F11, 'six_dossiers.3': K10 + ' petit donne ' + F11, 'six_dossiers.4': D10 + ' deroule', 'six_dossiers.5': D10 + ' noms3 neuf3', 'six_dossiers.6': D10 + ' noms6 neuf6', 'six_dossiers.7': S10 + ' deplie', 'six_dossiers.8': S10 + ' melange', 'six_dossiers.9': S10 + ' pile', 'six_dossiers.10': S10 + ' pile permission', 'six_dossiers.11': S10 + ' pile premiers',
   'skill.1': D13 + ' deplie13', 'skill.2': D13 + ' nom13 sorties', 'skill.3': 'P trait', 'skill.4': P13, 'skill.5': P13 + ' bulle', 'skill.6': P13 + ' bulle fige', 'skill.7': 'P partage', 'skill.8': 'P filiation', 'skill.9': D13 + ' trois13', 'skill.10': D13 + ' nom13', 'skill.11': D13 + ' nom13 depot',
   'journal.1': 'J cal', 'journal.2': F14 + ' ferme neuve', 'journal.3': F14 + ' ferme neuve journal', 'journal.4': D14 + ' jour', 'journal.5': D14 + ' fini', 'journal.6': D14 + ' fini fente', 'journal.7': D14 + ' fini pieces14', 'journal.8': D14 + ' fini memento',
   'fenetre_remplie.1': 'F', 'fenetre_remplie.2': F14, 'fenetre_remplie.3': 'F repere', 'fenetre_remplie.4': 'F poids', 'fenetre_remplie.5': 'F poids melange', 'fenetre_remplie.6': 'F poids melange pourquoi', 'fenetre_remplie.7': 'F poids court', 'fenetre_remplie.8': 'F poids court jauge', 'fenetre_remplie.9': 'F poids court gestes',
