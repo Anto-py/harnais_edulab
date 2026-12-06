@@ -893,7 +893,8 @@ window.MONTAGE = [
     "id": "12.8",
     "texte": [
      "Leonard, le héros du film Memento, avait trois supports pour remédier à son amnésie. Votre agent a les siens. <code>AGENTS.md</code> tient lieu de photos Polaroid : il dit ce qui se trouve dans quel dossier. Les skills sont ses notes manuscrites : elles solidifient les progrès faits dans vos façons de travailler. <code>JOURNAL.md</code> est son tatouage : il fixe ce qui a été fait.",
-     "Ces fichiers ne vivent pas qu'à la racine. Chaque dossier, chaque sous-dossier peut avoir son <code>AGENTS.md</code> et son <code>JOURNAL.md</code>. L'agent lit toujours ceux de la racine, mais ceux d'un sous-dossier seulement quand il y travaille. Chaque mémoire vit ainsi au plus près de ce qu'elle concerne, et sa fenêtre de contexte ne se remplit que de ce qui sert. Comme chaque dossier porte ses propres consignes, l'agent peut s'y comporter autrement."
+     "Ces fichiers ne vivent pas qu'à la racine. Chaque dossier, chaque sous-dossier peut avoir son <code>AGENTS.md</code> et son <code>JOURNAL.md</code>. L'agent lit toujours ceux de la racine, mais ceux d'un sous-dossier seulement quand il y travaille. Chaque mémoire vit ainsi au plus près de ce qu'elle concerne, et sa fenêtre de contexte ne se remplit que de ce qui sert. Comme chaque dossier porte ses propres consignes, l'agent peut s'y comporter autrement.",
+     "Certains agents tiennent aussi une mémoire automatique, à part : Claude Code la remplit d'office, Codex si vous l'activez. Elle se charge à chaque session, qu'elle serve ou non, et elle vit hors de votre dossier : vous ne la voyez pas, et elle ne vous suit pas d'un agent à l'autre. Vos mémoires vivent désormais dans vos fichiers. Demandez à votre agent de désactiver la sienne."
     ],
     "ecran": "Les trois objets de Memento se posent en petit au bout de leur ligne : le polaroïd sur `AGENTS.md`, la note sur `skills/`, le cercle tatoué sur `JOURNAL.md`."
    }
