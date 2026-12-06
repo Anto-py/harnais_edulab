@@ -1484,7 +1484,8 @@ window.MONTAGE = [
    {
     "id": "23.4",
     "texte": [
-     "<strong>Un petit outil.</strong> Dites à l'agent : « Utilise la skill conception_numerique », suivi de votre idée en une phrase. La skill vous interroge, puis écrit l'idée, le plan et la fiche du projet. Demandez ensuite à l'agent d'exécuter le plan, étape par étape."
+     "<strong>Un petit outil.</strong> Dites à l'agent : « Utilise la skill conception_numerique », suivi de votre idée en une phrase. La skill vous interroge, puis écrit l'idée, le plan et la fiche du projet. Demandez ensuite à l'agent d'exécuter le plan, étape par étape.",
+     "Pour tester l'outil, demandez à l'agent de se brancher à Chrome par le MCP Chrome DevTools. Il ouvre lui-même la page, clique, lit les erreurs et corrige, sans que vous lui envoyiez de captures d'écran. Ces allers-retours en moins économisent aussi des tokens."
     ],
     "ecran": "Une ligne de commande s'écrit dans un terminal : `/conception_numerique`, suivie d'un blanc souligné. Trois fichiers en sortent, l'idée, le plan, la fiche du projet. Puis une liste de trois étapes, sous les mots « le plan », se coche case après case. Puis `JOURNAL.md` s'allume en jaune. Sous le texte, la commande dans un bloc à copier."
    },
