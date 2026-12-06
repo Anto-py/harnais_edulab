@@ -1662,7 +1662,7 @@ window.MONTAGE = [
     "id": "25.6",
     "texte": [
      "Une sert à <strong>fiabiliser un outil qui grandit</strong>.",
-     "<code>equiper_projet</code> prend la suite de <code>conception_numerique</code>, pour le vibe coding avancé : une application qui garde des données ou sert à d'autres. Elle installe des vérifications que l'agent ne contrôle pas, des tests qui rendent un verdict à chaque modification. Sur Windows, ses deux scripts sont à adapter."
+     "<code>equiper_projet</code> prend la suite de <code>conception_numerique</code>, pour le vibe coding avancé qui fait appel à des bases de données. Elle installe des tests déterministes que l'agent se contente de lancer. Ces tests sont des petits programmes qui rendent un verdict à chaque modification. Il y a ainsi beaucoup moins de bugs d'écriture de code. Sur Windows, ses deux scripts seront à adapter."
     ],
     "ecran": "Cinquième rangée, « fiabiliser un outil qui grandit », une seule case en jaune ; les quatre premières sont blanches, les onze cases sont nommées. Sous le texte, un bouton jaune."
    }
