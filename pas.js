@@ -478,42 +478,6 @@ window.MONTAGE = [
    {
     "id": "7.7",
     "texte": [
-     "Imaginez maintenant que vous reposiez la demande du début, en désignant votre fichier : « Lis IDENTITE.md, puis propose-moi une accroche de dix minutes pour une formation sur l'IA. »"
-    ],
-    "ecran": "Retour à la fenêtre de contexte du pas 2, la demande et sa réponse grise. Le fichier `IDENTITE.md` glisse dans le rectangle, au-dessus de la demande : trois lignes, chacune marquée d'un point sarcelle, orange ou jaune (mon métier, ce que je transmets et à quels publics, une contrainte réelle)."
-   },
-   {
-    "id": "7.8",
-    "texte": [
-     "Cette fois, le modèle <mark class=\"these\">n'aurait plus à deviner</mark>, et sa réponse s'ajusterait à vous. Rien d'autre n'aurait changé."
-    ],
-    "ecran": "La carte de réponse se redessine : trois de ses lignes prennent la couleur du fichier. Les points d'interrogation ont disparu. Aucun texte de réponse n'est affiché."
-   },
-   {
-    "id": "7.9",
-    "texte": [
-     "Ce fichier est persistant. La conversation s'efface, lui <mark class=\"these\">reste sur votre disque</mark>. Un harnais à soi commence là."
-    ],
-    "ecran": "Le rectangle de la conversation se vide et s'éteint. Le fichier reste, posé sur un disque dessiné au trait : `IDENTITE.md`, son titre, deux lignes et une troisième, « (à compléter) »."
-   },
-   {
-    "id": "7.10",
-    "texte": [
-     "Il aurait pourtant fallu lui dire de le lire : de lui-même, l'agent ne l'ouvre pas.",
-     "Dans votre harnais, la mémoire sera mieux gérée que dans les harnais commerciaux : <mark class=\"these\">une mémoire n'est chargée que quand elle est utile</mark>. <code>IDENTITE.md</code> fait partie de celles qui le sont toujours."
-    ],
-    "ecran": "Le fichier reste sur son disque. Dans la fenêtre de contexte éteinte, un cadre en pointillé orange : « IDENTITE.md, lu seulement si vous le demandez »."
-   },
-   {
-    "id": "7.11",
-    "texte": [
-     "Reste à le faire lire à chaque conversation, sans avoir à le demander. C'est le rôle d'un troisième fichier, le seul que l'agent ouvre toujours de lui-même : <code>AGENTS.md</code>."
-    ],
-    "ecran": "Le dossier revient, avec `IDENTITE.md` et `PERSONA.md` sous la racine, en fond sarcelle léger, mention « désigné par AGENTS.md » en orange. Au-dessus d'eux, la ligne `AGENTS.md` attendue, grise et en pointillé, mention « à écrire, étape 8 »."
-   },
-   {
-    "id": "7.12",
-    "texte": [
      "<strong>Après la journée.</strong> Dans <code>IDENTITE.md</code>, les sections qui restent à remplir sont marquées <code>(à compléter)</code>. Ouvrez le fichier dans VSCodium et remplacez ces mentions par vos réponses. C'est du texte : <mark class=\"these\">vous pouvez l'écrire vous-même</mark>, sans passer par l'agent.",
      "<strong>Mes projets.</strong> Quels chantiers menez-vous, en dehors de vos formations ?",
      "<strong>Ma façon de travailler.</strong> Comment apprenez-vous et travaillez-vous le mieux ?",
@@ -522,6 +486,42 @@ window.MONTAGE = [
      "<strong>Une méthode pédagogique que j'aime utiliser.</strong> Laquelle, et comment la menez-vous ? <code>propose_formation</code> et <code>propose_sequence</code> pourront s'appuyer dessus."
     ],
     "ecran": "Les quatre points pleins reviennent, et `IDENTITE.md` et `PERSONA.md` restent dans le dossier, sous la racine."
+   },
+   {
+    "id": "7.8",
+    "texte": [
+     "Imaginez maintenant que vous reposiez la demande du début, en désignant votre fichier : « Lis IDENTITE.md, puis propose-moi une accroche de dix minutes pour une formation sur l'IA. »"
+    ],
+    "ecran": "Retour à la fenêtre de contexte du pas 2, la demande et sa réponse grise. Le fichier `IDENTITE.md` glisse dans le rectangle, au-dessus de la demande : quatre lignes, chacune marquée d'un point sarcelle, orange, jaune ou sarcelle sombre (mon métier, ce que je transmets et à quels publics, une contrainte réelle, la façon dont je veux être aidé)."
+   },
+   {
+    "id": "7.9",
+    "texte": [
+     "Cette fois, le modèle <mark class=\"these\">n'aurait plus à deviner</mark>, et sa réponse s'ajusterait à vous. Rien d'autre n'aurait changé."
+    ],
+    "ecran": "La carte de réponse se redessine : quatre de ses lignes prennent la couleur du fichier. Les points d'interrogation ont disparu. Aucun texte de réponse n'est affiché."
+   },
+   {
+    "id": "7.10",
+    "texte": [
+     "Ce fichier est persistant. La conversation s'efface, lui <mark class=\"these\">reste sur votre disque</mark>. Un harnais à soi commence là."
+    ],
+    "ecran": "Le rectangle de la conversation se vide et s'éteint. Le fichier reste, posé sur un disque dessiné au trait : `IDENTITE.md`, son titre, deux lignes et une troisième, « (à compléter) »."
+   },
+   {
+    "id": "7.11",
+    "texte": [
+     "Il aurait pourtant fallu lui dire de le lire : de lui-même, l'agent ne l'ouvre pas.",
+     "Dans votre harnais, la mémoire sera mieux gérée que dans les harnais commerciaux : <mark class=\"these\">une mémoire n'est chargée que quand elle est utile</mark>. <code>IDENTITE.md</code> fait partie de celles qui le sont toujours."
+    ],
+    "ecran": "Le fichier reste sur son disque. Dans la fenêtre de contexte éteinte, un cadre en pointillé orange : « IDENTITE.md, lu seulement si vous le demandez »."
+   },
+   {
+    "id": "7.12",
+    "texte": [
+     "Reste à le faire lire à chaque conversation, sans avoir à le demander. C'est le rôle d'un troisième fichier, le seul que l'agent ouvre toujours de lui-même : <code>AGENTS.md</code>."
+    ],
+    "ecran": "Le dossier revient, avec `IDENTITE.md` et `PERSONA.md` sous la racine, en fond sarcelle léger, mention « désigné par AGENTS.md » en orange. Au-dessus d'eux, la ligne `AGENTS.md` attendue, grise et en pointillé, mention « à écrire, étape 8 »."
    }
   ]
  },
@@ -885,7 +885,8 @@ window.MONTAGE = [
    {
     "id": "12.8",
     "texte": [
-     "Leonard, le héros du film Memento, avait trois supports pour remédier à son amnésie. Votre agent a les siens. <code>AGENTS.md</code> tient lieu de photos Polaroid : il dit ce qui se trouve dans quel dossier. Les skills sont ses notes manuscrites : elles solidifient les progrès faits dans vos façons de travailler. <code>JOURNAL.md</code> est son tatouage : il fixe ce qui a été fait."
+     "Leonard, le héros du film Memento, avait trois supports pour remédier à son amnésie. Votre agent a les siens. <code>AGENTS.md</code> tient lieu de photos Polaroid : il dit ce qui se trouve dans quel dossier. Les skills sont ses notes manuscrites : elles solidifient les progrès faits dans vos façons de travailler. <code>JOURNAL.md</code> est son tatouage : il fixe ce qui a été fait.",
+     "Ces fichiers ne vivent pas qu'à la racine. Chaque dossier, chaque sous-dossier peut avoir son <code>AGENTS.md</code> et son <code>JOURNAL.md</code>. L'agent lit toujours ceux de la racine, mais ceux d'un sous-dossier seulement quand il y travaille. Chaque mémoire vit ainsi au plus près de ce qu'elle concerne, et sa fenêtre de contexte ne se remplit que de ce qui sert. Comme chaque dossier porte ses propres consignes, l'agent peut s'y comporter autrement."
     ],
     "ecran": "Les trois objets de Memento se posent en petit au bout de leur ligne : le polaroïd sur `AGENTS.md`, la note sur `skills/`, le cercle tatoué sur `JOURNAL.md`."
    }
