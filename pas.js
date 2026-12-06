@@ -188,7 +188,7 @@ window.MONTAGE = [
    {
     "id": "4.8",
     "texte": [
-     "Vous n'avez donc jamais utilisé un modèle nu. Sa mémoire, vous venez de la lire. Le cheval que vous connaissez a toujours été harnaché."
+     "Vous n'avez donc jamais utilisé un modèle nu. Le cheval que vous connaissez a toujours été harnaché."
     ],
     "ecran": "La colonne s'efface. Le cheval seul, harnaché de couleur de la tête au crochet. C'est le dessin de l'étape 1, pas un trait de plus."
    },
@@ -820,10 +820,16 @@ window.MONTAGE = [
     "id": "11.11",
     "texte": [
      "<strong>À vous.</strong> Téléchargez les dossiers des skills <code>journaling</code>, <code>exploration_perso</code>, <code>fiche</code> et <code>creation_agents_md</code>. Décompressez-les et glissez-les dans <code>1.depot/</code>, votre boîte aux lettres.",
-     "Ces skills, vous les utiliserez plus tard. Je vous encourage à les relire, à les comprendre et à les modifier : une skill est un fichier texte, elle doit finir par épouser votre façon de travailler.",
      "Une skill, quelqu'un l'a écrite. Avant de l'intégrer, demandez à l'agent de l'examiner. Dites-lui : « analyse cette skill avant de l'intégrer : à quoi sert-elle, est-elle sûre (ce qu'elle lit, ce qu'elle écrit, ce qu'elle lance, ce qu'elle envoie au dehors), et comment s'intégrerait-elle harmonieusement dans mon harnais ? » Lisez sa réponse. Si elle vous convient, dites-lui : « intègre la skill que j'ai déposée dans 1.depot/ »."
     ],
     "ecran": "Bande « À vous » : quatre boutons jaunes, un par skill, qui livrent les dossiers en archives fabriquées par la page ; les deux phrases à dire à l'agent dans deux blocs à copier ; une case à cocher. Dans le dossier, `1.depot/` porte un filet orange. Cochée, la case trace la barre de croupière sur le cheval du coin. Compteur : 5 pièces sur 6."
+   },
+   {
+    "id": "11.12",
+    "texte": [
+     "Ces skills, vous les utiliserez plus tard dans cette formation. Je vous encourage à les relire, à les comprendre et à les modifier : une skill est un fichier texte, elle doit finir par épouser votre façon de travailler."
+    ],
+    "ecran": "Le dossier revient, `skills/` déplié sur les quatre skills du matin, comme au pas 9 ; `skills/` porte la mention « 4 skills »."
    }
   ]
  },
@@ -879,9 +885,9 @@ window.MONTAGE = [
    {
     "id": "12.7",
     "texte": [
-     "Reprenez les cinq pièces de l'étape 4. Le contexte et les instructions, vous venez de les écrire : <code>IDENTITE.md</code>, <code>PERSONA.md</code>, <code>AGENTS.md</code>, les skills, le journal. Les outils, les actions et les règles de permission viennent de l'agent que vous avez installé : c'est lui qui lit et écrit dans le dossier, et qui vous demande votre accord. <mark class=\"these\">Les deux pièces que vous avez écrites sont celles qui vous suivront d'un agent à l'autre</mark>."
+     "Reprenez les cinq pièces de l'étape 4. Le contexte et les instructions, vous venez de les écrire : <code>IDENTITE.md</code>, <code>PERSONA.md</code>, <code>AGENTS.md</code>, les skills, le journal. Les outils, les actions et les règles de permission viennent surtout de l'agent que vous avez installé : c'est lui qui lit et écrit dans le dossier, et qui vous demande votre accord. Certains outils vous suivront aussi, l'étape 16 dira lesquels. <mark class=\"these\">Les deux pièces que vous avez écrites sont celles qui vous suivront d'un agent à l'autre</mark>."
     ],
-    "ecran": "Les six sous-dossiers s'éteignent, les fichiers écrits restent allumés. Sous le dossier, les cinq pièces de l'étape 5 en deux rangées : « contexte » et « instructions » en sarcelle, « écrites par vous : elles vous suivent » ; « outils », « actions », « permissions » en gris, « viennent de l'agent installé »."
+    "ecran": "Les six sous-dossiers s'éteignent, les fichiers écrits restent allumés. Sous le dossier, les cinq pièces de l'étape 5 en deux rangées : « contexte » et « instructions » en sarcelle, « écrites par vous : elles vous suivent » ; « outils », « actions », « permissions » en gris, « viennent surtout de l'agent »."
    },
    {
     "id": "12.8",
@@ -1139,7 +1145,8 @@ window.MONTAGE = [
    {
     "id": "16.8",
     "texte": [
-     "Rien de cela ne se fait aujourd'hui. C'est pour après. Pour ajouter ces MCP ou créer vous-même d'autres outils en Python, il suffira de demander à votre agent comment faire. Il sait très bien faire cela et il vous guidera."
+     "Rien de cela ne se fait aujourd'hui. C'est pour après. Pour ajouter ces MCP ou créer vous-même d'autres outils en Python, il suffira de demander à votre agent comment faire. Il sait très bien faire cela et il vous guidera.",
+     "Ces deux sortes d'outils ne voyagent pas de la même façon. Un programme Python vit dans votre dossier : un autre agent le lancera tel quel, pourvu que uv soit installé. Un MCP se déclare dans les réglages de chaque agent : en changeant d'agent, il faudra le rebrancher."
     ],
     "ecran": "Les deux branches et ce qu'elles portent pâlissent. L'étiquette `mon_harnais/` reste nette. Au bas de la scène, la mention orange « après l'atelier »."
    }
