@@ -146,35 +146,35 @@ window.MONTAGE = [
    {
     "id": "4.2",
     "texte": [
-     "Le contexte : ce qu'on met dans sa fenêtre pour qu'il le lise."
+     "<mark class=\"these\">Le contexte</mark> : ce qu'on met dans sa fenêtre pour qu'il le lise."
     ],
     "ecran": "Le coussinet, sur le garrot, se colore en orange. Première ligne de la colonne : « contexte »."
    },
    {
     "id": "4.3",
     "texte": [
-     "Les instructions : la façon dont il doit s'y prendre."
+     "<mark class=\"these\">Les instructions</mark> : la façon dont il doit s'y prendre."
     ],
     "ecran": "Le coussinet passe au sarcelle. Le surdos se trace en orange. Deuxième ligne : « instructions »."
    },
    {
     "id": "4.4",
     "texte": [
-     "Les outils : ce qu'il peut aller consulter lui-même, sans que vous le recopiiez."
+     "<mark class=\"these\">Les outils</mark> : ce qu'il peut aller consulter lui-même, sans que vous le recopiiez."
     ],
     "ecran": "Les bois de bricole se tracent en orange. Troisième ligne : « outils »."
    },
    {
     "id": "4.5",
     "texte": [
-     "Les actions : ce qu'il peut modifier. Pour les plus risquées, effacer un fichier par exemple, il attend votre accord."
+     "<mark class=\"these\">Les actions</mark> : ce qu'il peut modifier. Pour les plus risquées, effacer un fichier par exemple, il attend votre accord."
     ],
     "ecran": "La barre de croupière se trace en orange. Quatrième ligne : « actions », suivie d'une petite main levée."
    },
    {
     "id": "4.6",
     "texte": [
-     "Les règles de permission : ce qu'il n'a pas le droit de toucher, quoi qu'on lui demande."
+     "<mark class=\"these\">Les règles de permission</mark> : ce qu'il n'a pas le droit de toucher, quoi qu'on lui demande."
     ],
     "ecran": "Le poitrail se trace en orange. Cinquième ligne : « règles de permission », suivie d'un cadenas."
    },
@@ -288,7 +288,7 @@ window.MONTAGE = [
    {
     "id": "6.2",
     "texte": [
-     "Un : l'éditeur de code, qu'on appelle aussi IDE, pour environnement de développement intégré. Il sert à voir et à ouvrir les fichiers d'un dossier. Celui de la journée s'appelle VSCodium. C'est un dérivé de VS Code, l'éditeur développé par Microsoft. Il a sur lui deux avantages. <mark class=\"these\">Il est libre</mark> : son code est public, chacun peut le lire et le vérifier. Et sa télémétrie est désactivée : il n'envoie pas de données d'usage à un fabricant. Il contient un terminal, une fenêtre où l'on tape des commandes au lieu de cliquer.",
+     "Un : l'éditeur de code, qu'on appelle aussi IDE, pour environnement de développement intégré. Il sert à voir et à ouvrir les fichiers d'un dossier. Celui de la journée s'appelle VSCodium. C'est un dérivé de VS Code, l'éditeur développé par Microsoft. Il a sur lui deux avantages. <mark class=\"these\">Il est libre</mark> : son code est public, chacun peut le lire et le vérifier. Et <mark class=\"these\">sa télémétrie est désactivée</mark> : il n'envoie pas de données d'usage à un fabricant. Il contient un terminal, une fenêtre où l'on tape des commandes au lieu de cliquer.",
      "Je vous propose VSCodium pour aujourd'hui, mais un autre éditeur ferait l'affaire : VS Code, Cursor ou Antigravity, par exemple. Tout ce que vous ferez aujourd'hui dans VSCodium, un autre éditeur pourra l'ouvrir et le lire : ce ne sont que des fichiers. On n'est pas mariés !"
     ],
     "ecran": "Premier emplacement : une fenêtre d'éditeur au trait, une colonne de fichiers à gauche, une bande de terminal en bas."
@@ -304,7 +304,7 @@ window.MONTAGE = [
    {
     "id": "6.4",
     "texte": [
-     "Trois : l'agent IA. C'est lui qui <mark class=\"these\">lit vos fichiers</mark>, envoie leur texte au modèle et écrit dans le dossier. Il se lance dans le terminal. De nombreux agents conviennent. Les plus connus sont Claude Code, Codex, Antigravity et Mistral Vibe."
+     "Trois : <mark class=\"these\">l'agent IA</mark>. C'est lui qui <mark class=\"these\">lit vos fichiers</mark>, envoie leur texte au modèle et écrit dans le dossier. Il se lance dans le terminal. De nombreux agents conviennent. Les plus connus sont Claude Code, Codex, Antigravity et Mistral Vibe."
     ],
     "ecran": "Troisième emplacement : dans la bande de terminal, un curseur clignote une fois puis une flèche part du dossier vers un nuage, « le modèle »."
    },
@@ -504,14 +504,14 @@ window.MONTAGE = [
    {
     "id": "7.10",
     "texte": [
-     "Ce fichier est persistant. La conversation s'efface, lui <mark class=\"these\">reste sur votre disque</mark>. Un harnais à soi commence là."
+     "Ce fichier est <mark class=\"these\">persistant</mark>. La conversation s'efface, lui <mark class=\"these\">reste sur votre disque</mark>. Un harnais à soi commence là."
     ],
     "ecran": "Le rectangle de la conversation se vide et s'éteint. Le fichier reste, posé sur un disque dessiné au trait : `IDENTITE.md`, son titre, deux lignes et une troisième, « (à compléter) »."
    },
    {
     "id": "7.11",
     "texte": [
-     "Il aurait pourtant fallu lui dire de le lire : de lui-même, l'agent ne l'ouvre pas.",
+     "Il aurait pourtant fallu lui dire de le lire : <mark class=\"these\">de lui-même, l'agent ne l'ouvre pas</mark>.",
      "Dans votre harnais, la mémoire sera mieux gérée que dans les harnais commerciaux : <mark class=\"these\">une mémoire n'est chargée que quand elle est utile</mark>. <code>IDENTITE.md</code> fait partie de celles qui le sont toujours."
     ],
     "ecran": "Le fichier reste sur son disque. Dans la fenêtre de contexte éteinte, un cadre en pointillé orange : « IDENTITE.md, lu seulement si vous le demandez »."
@@ -555,7 +555,7 @@ window.MONTAGE = [
    {
     "id": "8.4",
     "texte": [
-     "Le reste, il ne l'ouvre qu'au besoin : la fiche d'un sous-dossier avant d'y travailler, le début du journal dont parle l'étape 12, une procédure quand votre demande l'appelle."
+     "Le reste, <mark class=\"these\">il ne l'ouvre qu'au besoin</mark> : la fiche d'un sous-dossier avant d'y travailler, le début du journal dont parle l'étape 12, une procédure quand votre demande l'appelle."
     ],
     "ecran": "Trois lignes grisées s'entourent d'un pointillé orange, mention « au besoin », écrites avec leur place : `cours/AGENTS.md`, `JOURNAL.md`, `skills/…/SKILL.md`."
    },
@@ -820,14 +820,14 @@ window.MONTAGE = [
     "id": "11.11",
     "texte": [
      "<strong>À vous.</strong> Téléchargez les dossiers des skills <code>journaling</code>, <code>exploration_perso</code>, <code>fiche</code> et <code>creation_agents_md</code>. Décompressez-les et glissez-les dans <code>1.depot/</code>, votre boîte aux lettres.",
-     "Une skill, quelqu'un l'a écrite. Avant de l'intégrer, demandez à l'agent de l'examiner. Dites-lui : « analyse cette skill avant de l'intégrer : à quoi sert-elle, est-elle sûre (ce qu'elle lit, ce qu'elle écrit, ce qu'elle lance, ce qu'elle envoie au dehors), et comment s'intégrerait-elle harmonieusement dans mon harnais ? » Lisez sa réponse. Si elle vous convient, dites-lui : « intègre la skill que j'ai déposée dans 1.depot/ »."
+     "Une skill, quelqu'un l'a écrite. <mark class=\"these\">Avant de l'intégrer, demandez à l'agent de l'examiner</mark>. Dites-lui : « analyse cette skill avant de l'intégrer : à quoi sert-elle, est-elle sûre (ce qu'elle lit, ce qu'elle écrit, ce qu'elle lance, ce qu'elle envoie au dehors), et comment s'intégrerait-elle harmonieusement dans mon harnais ? » Lisez sa réponse. Si elle vous convient, dites-lui : « intègre la skill que j'ai déposée dans 1.depot/ »."
     ],
     "ecran": "Bande « À vous » : quatre boutons jaunes, un par skill, qui livrent les dossiers en archives fabriquées par la page ; les deux phrases à dire à l'agent dans deux blocs à copier ; une case à cocher. Dans le dossier, `1.depot/` porte un filet orange. Cochée, la case trace la barre de croupière sur le cheval du coin. Compteur : 5 pièces sur 6."
    },
    {
     "id": "11.12",
     "texte": [
-     "Ces skills, vous les utiliserez plus tard dans cette formation. Je vous encourage à les relire, à les comprendre et à les modifier : une skill est un fichier texte, elle doit finir par épouser votre façon de travailler."
+     "Ces skills, vous les utiliserez plus tard dans cette formation. Je vous encourage à les relire, à les comprendre et à les modifier : une skill est un fichier texte, <mark class=\"these\">elle doit finir par épouser votre façon de travailler</mark>."
     ],
     "ecran": "Le dossier revient, `skills/` déplié sur les quatre skills du matin, comme au pas 9 ; `skills/` porte la mention « 4 skills »."
    }
@@ -893,8 +893,8 @@ window.MONTAGE = [
     "id": "12.8",
     "texte": [
      "Leonard, le héros du film Memento, avait trois supports pour remédier à son amnésie. Votre agent a les siens. <code>AGENTS.md</code> tient lieu de photos Polaroid : il dit ce qui se trouve dans quel dossier. Les skills sont ses notes manuscrites : elles solidifient les progrès faits dans vos façons de travailler. <code>JOURNAL.md</code> est son tatouage : il fixe ce qui a été fait.",
-     "Ces fichiers ne vivent pas qu'à la racine. Chaque dossier, chaque sous-dossier peut avoir son <code>AGENTS.md</code> et son <code>JOURNAL.md</code>. L'agent lit toujours ceux de la racine, mais ceux d'un sous-dossier seulement quand il y travaille. Chaque mémoire vit ainsi au plus près de ce qu'elle concerne, et sa fenêtre de contexte ne se remplit que de ce qui sert. Comme chaque dossier porte ses propres consignes, l'agent peut s'y comporter autrement.",
-     "Certains agents tiennent aussi une mémoire automatique, à part : Claude Code la remplit d'office, Codex si vous l'activez. Elle se charge à chaque session, qu'elle serve ou non, et elle vit hors de votre dossier : vous ne la voyez pas, et elle ne vous suit pas d'un agent à l'autre. Vos mémoires vivent désormais dans vos fichiers. Demandez à votre agent de désactiver la sienne."
+     "Ces fichiers ne vivent pas qu'à la racine. Chaque dossier, chaque sous-dossier peut avoir son <code>AGENTS.md</code> et son <code>JOURNAL.md</code>. L'agent lit toujours ceux de la racine, mais ceux d'un sous-dossier seulement quand il y travaille. <mark class=\"these\">Chaque mémoire vit ainsi au plus près de ce qu'elle concerne</mark>, et sa fenêtre de contexte ne se remplit que de ce qui sert. Comme chaque dossier porte ses propres consignes, l'agent peut s'y comporter autrement.",
+     "Certains agents tiennent aussi une mémoire automatique, à part : Claude Code la remplit d'office, Codex si vous l'activez. Elle se charge à chaque session, qu'elle serve ou non, et <mark class=\"these\">elle vit hors de votre dossier</mark> : vous ne la voyez pas, et elle ne vous suit pas d'un agent à l'autre. Vos mémoires vivent désormais dans vos fichiers. <mark class=\"geste\">Demandez à votre agent de désactiver la sienne</mark>."
     ],
     "ecran": "Les trois objets de Memento se posent en petit au bout de leur ligne : le polaroïd sur `AGENTS.md`, la note sur `skills/`, le cercle tatoué sur `JOURNAL.md`."
    }
@@ -930,7 +930,7 @@ window.MONTAGE = [
    {
     "id": "13.4",
     "texte": [
-     "Pourquoi, puisqu'il a tout le texte sous les yeux ? Parce qu'il ne pèse pas tous les passages de la même façon. Pour répondre, un modèle donne un poids à chaque passage de sa fenêtre. On appelle ce poids son attention."
+     "Pourquoi, puisqu'il a tout le texte sous les yeux ? Parce qu'il ne pèse pas tous les passages de la même façon. Pour répondre, un modèle donne un poids à chaque passage de sa fenêtre. On appelle ce poids <mark class=\"these\">son attention</mark>."
     ],
     "ecran": "Clip. Chaque bande du rectangle reçoit une barre horizontale à sa droite : son poids, étiqueté « attention »."
    },
@@ -1147,7 +1147,7 @@ window.MONTAGE = [
     "id": "16.8",
     "texte": [
      "Rien de cela ne se fait aujourd'hui. C'est pour après. Pour ajouter ces MCP ou créer vous-même d'autres outils en Python, il suffira de demander à votre agent comment faire. Il sait très bien faire cela et il vous guidera.",
-     "Ces deux sortes d'outils ne voyagent pas de la même façon. Un programme Python vit dans votre dossier : un autre agent le lancera tel quel, pourvu que uv soit installé. Un MCP se déclare dans les réglages de chaque agent : en changeant d'agent, il faudra le rebrancher."
+     "Ces deux sortes d'outils ne voyagent pas de la même façon. Un programme Python vit dans votre dossier : un autre agent <mark class=\"these\">le lancera tel quel</mark>, pourvu que uv soit installé. Un MCP se déclare dans les réglages de chaque agent : en changeant d'agent, il faudra <mark class=\"these\">le rebrancher</mark>."
     ],
     "ecran": "Les deux branches et ce qu'elles portent pâlissent. L'étiquette `mon_harnais/` reste nette. Au bas de la scène, la mention orange « après l'atelier »."
    }
@@ -1176,7 +1176,7 @@ window.MONTAGE = [
    {
     "id": "17.3",
     "texte": [
-     "Un second cerveau y remédie. L'expression, popularisée par Tiago Forte, désigne un lieu hors de votre tête où vous rangez ce que vous apprenez, pour le retrouver. Votre harnais lui a réservé une place ce matin : <code>3.connaissances/</code>."
+     "Un second cerveau y remédie. L'expression, popularisée par Tiago Forte, désigne <mark class=\"these\">un lieu hors de votre tête</mark> où vous rangez ce que vous apprenez, pour le retrouver. Votre harnais lui a réservé une place ce matin : <code>3.connaissances/</code>."
     ],
     "ecran": "La première case passe au blanc. Seconde case, en jaune, titrée « un second cerveau », sous-titre `3.connaissances/` : cinq fiches reliées par des traits sarcelle. À droite, l'agent, un terminal `>_`, tire une flèche orange vers les fiches ; à gauche, un globe « Internet » grisé, sa flèche barrée."
    },
@@ -1486,7 +1486,7 @@ window.MONTAGE = [
     "id": "23.4",
     "texte": [
      "<strong>Un petit outil.</strong> Dites à l'agent : « Utilise la skill conception_numerique », suivi de votre idée en une phrase. La skill vous interroge, puis écrit l'idée, le plan et la fiche du projet. Demandez ensuite à l'agent d'exécuter le plan, étape par étape.",
-     "Pour tester l'outil, demandez à l'agent de se brancher à Chrome par le MCP Chrome DevTools. Il ouvre lui-même la page, clique, lit les erreurs et corrige, sans que vous lui envoyiez de captures d'écran. Ces allers-retours en moins économisent aussi des tokens."
+     "Pour tester l'outil, demandez à l'agent de se brancher à Chrome par le MCP Chrome DevTools. <mark class=\"these\">Il ouvre lui-même la page, clique, lit les erreurs et corrige</mark>, sans que vous lui envoyiez de captures d'écran. Ces allers-retours en moins économisent aussi des tokens."
     ],
     "ecran": "Une ligne de commande s'écrit dans un terminal : `/conception_numerique`, suivie d'un blanc souligné. Trois fichiers en sortent, l'idée, le plan, la fiche du projet. Puis une liste de trois étapes, sous les mots « le plan », se coche case après case. Puis `JOURNAL.md` s'allume en jaune. Sous le texte, la commande dans un bloc à copier."
    },
@@ -1664,7 +1664,7 @@ window.MONTAGE = [
     "id": "25.6",
     "texte": [
      "Une sert à <strong>fiabiliser un outil qui grandit</strong>.",
-     "<code>equiper_projet</code> prend la suite de <code>conception_numerique</code>, pour le vibe coding avancé qui fait appel à des bases de données. Elle installe des tests déterministes que l'agent se contente de lancer. Ces tests sont des petits programmes qui rendent un verdict à chaque modification. Il y a ainsi beaucoup moins de bugs d'écriture de code. Sur Windows, ses deux scripts seront à adapter."
+     "<code>equiper_projet</code> prend la suite de <code>conception_numerique</code>, pour le vibe coding avancé qui fait appel à des bases de données. Elle installe <mark class=\"these\">des tests déterministes que l'agent se contente de lancer</mark>. Ces tests sont des petits programmes qui rendent un verdict à chaque modification. Il y a ainsi beaucoup moins de bugs d'écriture de code. Sur Windows, ses deux scripts seront à adapter."
     ],
     "ecran": "Cinquième rangée, « fiabiliser un outil qui grandit », une seule case en jaune ; les quatre premières sont blanches, les onze cases sont nommées. Sous le texte, un bouton jaune."
    }
