@@ -562,7 +562,7 @@ window.MONTAGE = [
    {
     "id": "8.5",
     "texte": [
-     "Pourquoi ne pas tout lui donner d'un coup ? Parce qu'un modèle <mark class=\"these\">lit mal un texte très long</mark>. L'étape 13 dit pourquoi."
+     "Pourquoi ne pas tout lui donner d'un coup ? Parce qu'un modèle <mark class=\"these\">lit mal un texte très long</mark>. Souvenez-vous de cette histoire de fenêtre de contexte."
     ],
     "ecran": "Même image qu'au pas 4 : les trois lignes « au besoin », entourées de pointillés, sont ce qu'on ne charge pas d'un coup."
    },
