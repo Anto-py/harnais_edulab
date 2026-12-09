@@ -88,116 +88,116 @@ window.MONTAGE = [
  },
  {
   "n": 3,
-  "cle": "fenetre_contexte",
-  "titre": "Ce que le modèle a sous les yeux",
-  "sources": "le seuil de 60 à 70 % est une estimation de l'auteur, non mesurée.",
-  "pas": [
-   {
-    "id": "3.1",
-    "texte": [
-     "Si le modèle prolonge un texte, de quel texte part-il ?",
-     "De <mark class=\"these\">sa fenêtre de contexte</mark>. C'est tout le texte qu'il a sous les yeux au moment de répondre : votre demande, la conversation en cours, ce qu'on y ajoute."
-    ],
-    "ecran": "Le cadre se resserre sur la tête et l'encolure du cheval, agrandies un peu moins de deux fois. Devant ses yeux, un rectangle au trait : la fenêtre de contexte. Trois bandes s'y rangent, étiquetées : votre demande, la conversation en cours, ce qu'on y a ajouté."
-   },
-   {
-    "id": "3.2",
-    "texte": [
-     "Ce qui n'y est pas n'existe pas pour lui. Voilà pourquoi une nouvelle conversation repart de zéro. <mark class=\"these\">Votre cheval est amnésique</mark>."
-    ],
-    "ecran": "Hors du rectangle, quatre bandes grises apparaissent, puis s'éteignent. Le rectangle se vide d'un coup : une nouvelle conversation."
-   },
-   {
-    "id": "3.3",
-    "texte": [
-     "Et la mémoire de votre chatbot ? Pour que le modèle s'en serve, elle doit entrer dans sa fenêtre. C'est le harnais du fournisseur qui l'y place."
-    ],
-    "ecran": "La fenêtre vidée au pas précédent. Une bande bordée d'orange tombe d'en haut dans la première case : « votre mémoire », et à sa droite, en gris italique, « placée par le fournisseur »."
-   },
-   {
-    "id": "3.4",
-    "texte": [
-     "Un cheval de trait porte des œillères, des volets fixés près de ses yeux. Il ne voit que ce qui est devant lui. Le modèle aussi, sauf que <mark class=\"these\">ses œillères sont une limite de texte</mark>."
-    ],
-    "ecran": "Les trois bandes sont revenues dans le rectangle. L'œillère se trace en orange sur la tête du cheval. Deux lignes en partent et bordent le rectangle : il ne voit que cela."
-   },
-   {
-    "id": "3.5",
-    "texte": [
-     "Bien avant d'atteindre cette limite, dès que la fenêtre est remplie à 60 ou 70 %, <mark class=\"these\">la qualité des réponses diminue</mark>, et de plus en plus à mesure qu'elle se remplit. Pour un projet long, c'est un vrai problème. Le harnais y répondra."
-    ],
-    "ecran": "L'œillère et ses deux lignes restent ; les trois bandes pâlissent. La fenêtre se remplit par le bas jusqu'à presque son bord. Une bande hachurée orange la traverse entre 60 et 70 % de sa hauteur, notée « 60 à 70 % » en orange. Au-delà, le remplissage passe du sarcelle au gris, de plus en plus. En haut, à la main : « la qualité baisse »."
-   }
-  ]
- },
- {
-  "n": 4,
   "cle": "cinq_pieces",
   "titre": "Un harnais, cinq pièces",
   "sources": "<a href=\"https://matthewfalcomata.com/resources/chatgpt-vs-claude-ai-harnesses\">Matthew Falcomata, « ChatGPT vs Claude: Why the AI Harness Matters More Than the Model »</a>, un avis de consultant, sans mesure.",
   "pas": [
    {
-    "id": "4.1",
+    "id": "3.1",
     "texte": [
-     "Qui décide de ce qu'on place devant le modèle ? Le harnais. Il a cinq pièces."
+     "Ce harnais a cinq pièces."
     ],
-    "ecran": "Retour au cheval entier, sangles grises, œillère en sarcelle. À droite, à la place de la charge, une colonne de cinq lignes vides, numérotées. Dans toute l'étape, le mot d'une ligne prend la couleur de sa pièce, orange puis sarcelle ; la bride, la sangle du ventre et le trait restent gris jusqu'au pas 7."
+    "ecran": "Le cheval entier, sangles grises. À droite, à la place de la charge, une colonne de cinq lignes vides, numérotées. Dans toute l'étape, le mot d'une ligne prend la couleur de sa pièce, orange puis sarcelle ; la bride, la sangle du ventre et le trait restent gris jusqu'au pas 7."
    },
    {
-    "id": "4.2",
+    "id": "3.2",
     "texte": [
-     "<mark class=\"these\">Le contexte</mark> : ce qu'on met dans sa fenêtre pour qu'il le lise."
+     "<mark class=\"these\">Le contexte</mark> : ce qu'on lui donne à lire."
     ],
     "ecran": "Le coussinet, sur le garrot, se colore en orange. Première ligne de la colonne : « contexte »."
    },
    {
-    "id": "4.3",
+    "id": "3.3",
     "texte": [
      "<mark class=\"these\">Les instructions</mark> : la façon dont il doit s'y prendre."
     ],
     "ecran": "Le coussinet passe au sarcelle. Le surdos se trace en orange. Deuxième ligne : « instructions »."
    },
    {
-    "id": "4.4",
+    "id": "3.4",
     "texte": [
      "<mark class=\"these\">Les outils</mark> : ce qu'il peut aller consulter lui-même, sans que vous le recopiiez."
     ],
     "ecran": "Les bois de bricole se tracent en orange. Troisième ligne : « outils »."
    },
    {
-    "id": "4.5",
+    "id": "3.5",
     "texte": [
      "<mark class=\"these\">Les actions</mark> : ce qu'il peut modifier. Pour les plus risquées, effacer un fichier par exemple, il attend votre accord."
     ],
     "ecran": "La barre de croupière se trace en orange. Quatrième ligne : « actions », suivie d'une petite main levée."
    },
    {
-    "id": "4.6",
+    "id": "3.6",
     "texte": [
      "<mark class=\"these\">Les règles de permission</mark> : ce qu'il n'a pas le droit de toucher, quoi qu'on lui demande."
     ],
     "ecran": "Le poitrail se trace en orange. Cinquième ligne : « règles de permission », suivie d'un cadenas."
    },
    {
-    "id": "4.7",
+    "id": "3.7",
     "texte": [
      "<mark class=\"these\">Votre chatbot a déjà tout cela</mark>. Sa mémoire fait partie de son contexte. Ses connecteurs, des branchements vers d'autres services, sont ses outils."
     ],
     "ecran": "Toutes les pièces sont en sarcelle. Dans la colonne, deux lignes se soulignent : « contexte » reçoit la mention « sa mémoire », « outils » reçoit « ses connecteurs »."
    },
    {
-    "id": "4.8",
+    "id": "3.8",
     "texte": [
      "Vous n'avez donc jamais utilisé un modèle nu. Le cheval que vous connaissez a toujours été harnaché."
     ],
     "ecran": "La colonne s'efface. Le cheval seul, harnaché de couleur de la tête au crochet. C'est le dessin de l'étape 1, pas un trait de plus."
    },
    {
-    "id": "4.9",
+    "id": "3.9",
     "texte": [
      "Mais ce harnais n'est pas le vôtre : <mark class=\"these\">il appartient au fournisseur</mark>. Vous ne décidez pas complètement de ce qui est dedans. Vous laissez un tiers équiper votre cheval comme il équipe tous les autres. Voilà le jardin clos : un harnais qui ne vous appartient pas."
     ],
     "ecran": "Le cadre recule. Un mur au trait sarcelle se dresse autour du cheval : un enclos sans remplissage, qui borde la gravure et laisse voir le cheval, avec une porte fermée sur son côté droit. Sur le bandeau du haut, en capitales : « jardin clos »."
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "cle": "fenetre_contexte",
+  "titre": "Ce que le modèle a sous les yeux",
+  "sources": "le seuil de 60 à 70 % est une estimation de l'auteur, non mesurée.",
+  "pas": [
+   {
+    "id": "4.1",
+    "texte": [
+     "La première pièce, le contexte, mérite qu'on s'y arrête. Si le modèle prolonge un texte, de quel texte part-il ?",
+     "De <mark class=\"these\">sa fenêtre de contexte</mark>. C'est tout le texte qu'il a sous les yeux au moment de répondre : votre demande, la conversation en cours, ce qu'on y ajoute."
+    ],
+    "ecran": "Le mur et le second cheval s'effacent, les sangles repassent au gris. Le cadre se resserre sur la tête et l'encolure du cheval, agrandies un peu moins de deux fois. Devant ses yeux, un rectangle au trait : la fenêtre de contexte. Trois bandes s'y rangent, étiquetées : votre demande, la conversation en cours, ce qu'on y a ajouté."
+   },
+   {
+    "id": "4.2",
+    "texte": [
+     "Ce qui n'y est pas n'existe pas pour lui. Voilà pourquoi une nouvelle conversation repart de zéro. <mark class=\"these\">Votre cheval est amnésique</mark>."
+    ],
+    "ecran": "Hors du rectangle, quatre bandes grises apparaissent, puis s'éteignent. Le rectangle se vide d'un coup : une nouvelle conversation."
+   },
+   {
+    "id": "4.3",
+    "texte": [
+     "Et la mémoire de votre chatbot ? Pour que le modèle s'en serve, elle doit entrer dans sa fenêtre. C'est le harnais du fournisseur qui l'y place."
+    ],
+    "ecran": "La fenêtre vidée au pas précédent. Une bande bordée d'orange tombe d'en haut dans la première case : « votre mémoire », et à sa droite, en gris italique, « placée par le fournisseur »."
+   },
+   {
+    "id": "4.4",
+    "texte": [
+     "Un cheval de trait porte des œillères, des volets fixés près de ses yeux. Il ne voit que ce qui est devant lui. Le modèle aussi, sauf que <mark class=\"these\">ses œillères sont une limite de texte</mark>."
+    ],
+    "ecran": "Les trois bandes sont revenues dans le rectangle. L'œillère se trace en orange sur la tête du cheval. Deux lignes en partent et bordent le rectangle : il ne voit que cela."
+   },
+   {
+    "id": "4.5",
+    "texte": [
+     "Bien avant d'atteindre cette limite, dès que la fenêtre est remplie à 60 ou 70 %, <mark class=\"these\">la qualité des réponses diminue</mark>, et de plus en plus à mesure qu'elle se remplit. Pour un projet long, c'est un vrai problème. Le harnais y répondra."
+    ],
+    "ecran": "L'œillère et ses deux lignes restent ; les trois bandes pâlissent. La fenêtre se remplit par le bas jusqu'à presque son bord. Une bande hachurée orange la traverse entre 60 et 70 % de sa hauteur, notée « 60 à 70 % » en orange. Au-delà, le remplissage passe du sarcelle au gris, de plus en plus. En haut, à la main : « la qualité baisse »."
    }
   ]
  },
@@ -212,7 +212,7 @@ window.MONTAGE = [
     "texte": [
      "Quel est le format de texte le plus adapté à la construction d'un harnais ?"
     ],
-    "ecran": "Le mur et le second cheval s'effacent. Les couleurs quittent les sangles : le cheval redevient la gravure noire de l'ouverture, se réduit et glisse vers le coin inférieur droit, où il reste. Ce harnais-là reste à poser. La page change de régime : le texte prend la gauche, une colonne vide s'ouvre à droite. Trois fichiers du kit tombent en pile, avec une flèche de téléchargement."
+    "ecran": "La fenêtre, l'œillère et le remplissage s'effacent, le cadre se desserre : le cheval redevient la gravure noire de l'ouverture, se réduit et glisse vers le coin inférieur droit, où il reste. Ce harnais-là reste à poser. La page change de régime : le texte prend la gauche, une colonne vide s'ouvre à droite. Trois fichiers du kit tombent en pile, avec une flèche de téléchargement."
    },
    {
     "id": "5.2",
@@ -534,7 +534,7 @@ window.MONTAGE = [
    {
     "id": "8.1",
     "texte": [
-     "Comment l'agent saura-t-il lire ces deux fichiers sans qu'on le lui demande ? Par un troisième, <code>AGENTS.md</code>. C'est la <mark class=\"these\">porte du dossier</mark> : l'agent le lit avant d'agir, à chaque conversation."
+     "Comment l'agent saura-t-il lire ces deux fichiers sans qu'on le lui demande ? Par un troisième, <code>AGENTS.md</code>. C'est la <mark class=\"these\">porte du dossier</mark>, comme la fiche affichée à l'entrée d'un local : le plan et les règles qu'un remplaçant lit en entier avant d'agir, à chaque conversation."
     ],
     "ecran": "Dans le dossier, la ligne `AGENTS.md` apparaît en aplat sarcelle, mention « lu d'abord », au-dessus d'`IDENTITE.md` et de `PERSONA.md`. Les six sous-dossiers restent absents jusqu'à l'étape 10."
    },
@@ -857,7 +857,7 @@ window.MONTAGE = [
     "id": "12.3",
     "texte": [
      "Pour ne rien perdre, vous demandez à l'agent de noter l'essentiel dans un fichier, <code>JOURNAL.md</code>, l'entrée la plus récente en haut. La prochaine fois, il lira les premières lignes et saura où vous en étiez.",
-     "<mark class=\"these\">Un journal sert à retrouver le fil</mark>. Il ne sert pas à tout raconter."
+     "<code>AGENTS.md</code> est la fiche sur la porte du local : on la réécrit quand les règles changent. <code>JOURNAL.md</code> est le journal de classe : on y ajoute en haut ce qui a été fait, sans jamais effacer hier. <mark class=\"these\">Un journal sert à retrouver le fil</mark>. Il ne sert pas à tout raconter."
     ],
     "ecran": "Sous la fenêtre repliée, le fichier `JOURNAL.md` s'ouvre : trois entrées, la plus récente en haut, surlignée de jaune et datée « aujourd'hui » ; les deux autres ont une barre grise pour date. Une flèche orange va de l'entrée du haut à la fenêtre neuve."
    },
@@ -885,15 +885,15 @@ window.MONTAGE = [
    {
     "id": "12.7",
     "texte": [
-     "Reprenez les cinq pièces de l'étape 4. Le contexte et les instructions, vous venez de les écrire : <code>IDENTITE.md</code>, <code>PERSONA.md</code>, <code>AGENTS.md</code>, les skills, le journal. Les outils, les actions et les règles de permission viennent surtout de l'agent que vous avez installé : c'est lui qui lit et écrit dans le dossier, et qui vous demande votre accord. Certains outils vous suivront aussi, l'étape 16 dira lesquels. <mark class=\"these\">Les deux pièces que vous avez écrites sont celles qui vous suivront d'un agent à l'autre</mark>."
+     "Reprenez les cinq pièces de l'étape 3. Le contexte et les instructions, vous venez de les écrire : <code>IDENTITE.md</code>, <code>PERSONA.md</code>, <code>AGENTS.md</code>, les skills, le journal. Les outils, les actions et les règles de permission viennent surtout de l'agent que vous avez installé : c'est lui qui lit et écrit dans le dossier, et qui vous demande votre accord. Certains outils vous suivront aussi, l'étape 16 dira lesquels. <mark class=\"these\">Les deux pièces que vous avez écrites sont celles qui vous suivront d'un agent à l'autre</mark>."
     ],
-    "ecran": "Les six sous-dossiers s'éteignent, les fichiers écrits restent allumés. Sous le dossier, les cinq pièces de l'étape 5 en deux rangées : « contexte » et « instructions » en sarcelle, « écrites par vous : elles vous suivent » ; « outils », « actions », « permissions » en gris, « viennent surtout de l'agent »."
+    "ecran": "Les six sous-dossiers s'éteignent, les fichiers écrits restent allumés. Sous le dossier, les cinq pièces de l'étape 3 en deux rangées : « contexte » et « instructions » en sarcelle, « écrites par vous : elles vous suivent » ; « outils », « actions », « permissions » en gris, « viennent surtout de l'agent »."
    },
    {
     "id": "12.8",
     "texte": [
      "Leonard, le héros du film Memento, avait trois supports pour remédier à son amnésie. Votre agent a les siens. <code>AGENTS.md</code> tient lieu de photos Polaroid : il dit ce qui se trouve dans quel dossier. Les skills sont ses notes manuscrites : elles solidifient les progrès faits dans vos façons de travailler. <code>JOURNAL.md</code> est son tatouage : il fixe ce qui a été fait.",
-     "Ces fichiers ne vivent pas qu'à la racine. Chaque dossier, chaque sous-dossier peut avoir son <code>AGENTS.md</code> et son <code>JOURNAL.md</code>. L'agent lit toujours ceux de la racine, mais ceux d'un sous-dossier seulement quand il y travaille. <mark class=\"these\">Chaque mémoire vit ainsi au plus près de ce qu'elle concerne</mark>, et sa fenêtre de contexte ne se remplit que de ce qui sert. Comme chaque dossier porte ses propres consignes, l'agent peut s'y comporter autrement.",
+     "Ces fichiers ne vivent pas qu'à la racine. Chaque dossier, chaque sous-dossier peut avoir son <code>AGENTS.md</code> et son <code>JOURNAL.md</code>. L'agent lit toujours <code>AGENTS.md</code> à la racine, et n'ouvre le début du journal ou les fichiers d'un sous-dossier que quand il en a besoin. <mark class=\"these\">Chaque mémoire vit ainsi au plus près de ce qu'elle concerne</mark>, et sa fenêtre de contexte ne se remplit que de ce qui sert. Comme chaque dossier porte ses propres consignes, l'agent peut s'y comporter autrement.",
      "Certains agents tiennent aussi une mémoire automatique, à part : Claude Code la remplit d'office, Codex si vous l'activez. Elle se charge à chaque session, qu'elle serve ou non, et <mark class=\"these\">elle vit hors de votre dossier</mark> : vous ne la voyez pas, et elle ne vous suit pas d'un agent à l'autre. Vos mémoires vivent désormais dans vos fichiers. <mark class=\"geste\">Demandez à votre agent de désactiver la sienne</mark>."
     ],
     "ecran": "Les trois objets de Memento se posent en petit au bout de leur ligne : le polaroïd sur `AGENTS.md`, la note sur `skills/`, le cercle tatoué sur `JOURNAL.md`."
