@@ -1688,68 +1688,118 @@ window.MONTAGE = [
  },
  {
   "n": 27,
+  "cle": "possible",
+  "titre": "Ce que mon harnais a rendu possible",
+  "sources": "",
+  "pas": [
+   {
+    "id": "27.1",
+    "texte": [
+     "Un harnais rend l'agent plus efficace dans bien des domaines, et <mark class=\"these\">tout particulièrement en vibe coding</mark>, quand on décrit un outil à l'agent et qu'il en écrit le code. J'ai choisi dans le mien quelques exemples emblématiques, pour vous montrer ce qu'il permet et vous donner des idées."
+    ],
+    "ecran": "Cinq cases vides, en pointillé, l'une sous l'autre."
+   },
+   {
+    "id": "27.2",
+    "texte": [
+     "<strong>Une conférence d'une heure quarante, ramenée à cinq minutes.</strong> Le magazine Médor a filmé une soirée sur l'implantation de Google dans le Hainaut. L'agent en a récupéré la transcription sur YouTube. Comme mon module sur l'écologie de l'IA était déjà écrit dans le dossier du cours, il a repéré six moments utiles et les a rangés dans l'ordre de mes heures de cours, pas dans celui de la conférence. Il a ensuite découpé la vidéo et adouci chaque coupe. Le résultat, projeté en classe : <a href=\"https://www.youtube.com/watch?v=tCdYOQncnAo&amp;list=PLEpGgzxJ-6hPqBw2vlAQlZTMaHDRUjPXV&amp;index=28\">le montage de 5 minutes 26</a>."
+    ],
+    "ecran": "La première case s'allume, en jaune : une bande de film, « une conférence, cinq minutes », et dessous « 1 h 42 devenue 5 min 26 »."
+   },
+   {
+    "id": "27.3",
+    "texte": [
+     "<strong>Un site de voyage, la veille du départ.</strong> Avant un séjour à Rome avec ma fille, j'avais préparé le programme avec l'agent, dans <code>2.recherches/</code> : visites, réservations, adresses. Le soir précédant le départ, en trente minutes, il en a tiré <a href=\"https://anto-py.github.io/rome_26/\">un petit site</a> que nous avons installé sur nos deux téléphones : le programme du jour, une carte, ce qui compte maintenant, le tout lisible sans réseau. <mark class=\"these\">Une idée toute trouvée pour un voyage scolaire.</mark>"
+    ],
+    "ecran": "La deuxième case s'allume, en jaune : un téléphone et une épingle de carte, « un site de voyage », et dessous « Rome, sans réseau, sur deux téléphones ». La première reste allumée, en sarcelle."
+   },
+   {
+    "id": "27.4",
+    "texte": [
+     "<strong>Les inscriptions, sans rien recopier.</strong> Dans mon école, l'inscription d'un élève se fait en entretien, avec ses parents. Un formulaire Microsoft Forms, rempli pendant l'entretien, suffit désormais : Power Automate en tire la fiche à signer, le récapitulatif pour la farde et les lignes des registres. Ce genre d'automatisation échoue souvent en silence : un champ reste vide, et tout paraît pourtant réussi. À chaque piège rencontré, l'agent l'a noté dans le harnais. Ces notes sont devenues une skill, qui guide le montage de chaque nouvelle automatisation, <mark class=\"these\">pour ne plus refaire les mêmes erreurs</mark>."
+    ],
+    "ecran": "La troisième case s'allume, en jaune : un formulaire d'où partent trois feuilles, « les inscriptions », et dessous « un formulaire, la fiche et les registres »."
+   },
+   {
+    "id": "27.5",
+    "texte": [
+     "<strong>Un jeu de cartes tiré du Uno.</strong> J'avais rangé dans mon harnais des fiches sur les Mecanicartes, des cartes pour concevoir des jeux. L'une d'elles propose de partir d'un jeu connu et d'en détourner une ou deux règles. Avec l'agent, nous avons pris le Uno pour la première manche et le Rami pour la deuxième, puis nous y avons versé le contenu de mon module sur les données. Les élèves y cèdent leurs données, en font des profils, puis découvrent qu'une entreprise d'IA rafle le tout. Le jeu a <a href=\"https://anto-py.github.io/marche_des_donnees/\">son site</a>."
+    ],
+    "ecran": "La quatrième case s'allume, en jaune : deux cartes à jouer en éventail, « un jeu de cartes », et dessous « le Uno et le Rami détournés »."
+   },
+   {
+    "id": "27.6",
+    "texte": [
+     "<strong>Mon propre Notion, que l'agent lit et écrit.</strong> En vibe coding, j'ai construit ma propre version de Notion, hébergée sur mon serveur, et j'y ai importé toutes mes pages. Mon harnais y est relié : l'agent y cherche, y lit et y écrit. Une idée notée sur mon téléphone rejoint le harnais ; un fichier du harnais devient une page que je peux partager. Rien ne se publie sans mon accord."
+    ],
+    "ecran": "La cinquième case s'allume, en jaune : une page et une flèche dans chaque sens vers l'invite de l'agent, « mon propre Notion », et dessous « l'agent y lit et y écrit »."
+   }
+  ]
+ },
+ {
+  "n": 28,
   "cle": "mots",
   "titre": "Huit mots à emporter",
   "sources": "",
   "pas": [
    {
-    "id": "27.1",
+    "id": "28.1",
     "texte": [
      "Modèle de langage : le programme qui prolonge un texte."
     ],
     "ecran": "Huit vignettes vides, en pointillé, sur deux rangées de quatre. La première s'allume, avec son mot dessous : le cheval gravé, sans couleur."
    },
    {
-    "id": "27.2",
+    "id": "28.2",
     "texte": [
      "Fenêtre de contexte : ce qu'il a sous les yeux."
     ],
     "ecran": "Deuxième vignette : le rectangle de la fenêtre de contexte, trois passages dedans, et un œil qui le regarde."
    },
    {
-    "id": "27.3",
+    "id": "28.3",
     "texte": [
      "Harnais : tout ce qui l'entoure."
     ],
     "ecran": "Troisième vignette : les six pièces du harnais en sarcelle, sans le cheval."
    },
    {
-    "id": "27.4",
+    "id": "28.4",
     "texte": [
      "Agent : le programme qui lit vos fichiers et les donne au modèle."
     ],
     "ecran": "Quatrième vignette : un fichier `.md`, une flèche vers un terminal et son invite, une flèche orange qui sort du cadre, vers le modèle."
    },
    {
-    "id": "27.5",
+    "id": "28.5",
     "texte": [
      "Jardin clos : un harnais qui ne vous appartient pas."
     ],
     "ecran": "Cinquième vignette : l'enclos en double trait et sa porte fermée."
    },
    {
-    "id": "27.6",
+    "id": "28.6",
     "texte": [
      "Fichier persistant : ce qui reste quand la conversation s'efface."
     ],
     "ecran": "Sixième vignette : un fichier `.md` posé sur le disque."
    },
    {
-    "id": "27.7",
+    "id": "28.7",
     "texte": [
      "Skill : un savoir-faire écrit."
     ],
     "ecran": "Septième vignette : la note manuscrite, papier jaune griffonné."
    },
    {
-    "id": "27.8",
+    "id": "28.8",
     "texte": [
      "Second cerveau : ce que vous avez compris, rangé pour que l'agent y puise."
     ],
     "ecran": "Huitième vignette : trois fiches jaunes reliées par des traits sarcelle, dans le dossier `3.connaissances/`."
    },
    {
-    "id": "27.9",
+    "id": "28.9",
     "texte": [
      "Ce matin, votre mémoire restait chez un fournisseur, dans son jardin clos. Ce soir, elle tient dans un dossier de fichiers texte qui vous appartient, et que n'importe quel agent sait lire. Quand un résultat vous décevra, avant d'accuser le cheval, regardez le harnais."
     ],
@@ -1822,6 +1872,10 @@ window.SKILLS = {
  },
  "journaling": {
   "journaling/SKILL.md": "---\nname: journaling\ndescription: \"Ajoute une entrée compacte à JOURNAL.md, la plus récente en haut, résumant ce qui vient d'être produit dans ce dossier. Se déclenche uniquement sur demande explicite : « note ça dans mon journal », « journalise ce qu'on vient de faire », « mémorise ça dans le journal », ou /journaling.\"\n---\n\n# Journaling\n\nSkill minimale, sans dépendance externe : elle relit `JOURNAL.md`, à la racine, et la dernière production de la conversation (par exemple un projet préparé par `conception_numerique`, ou le montage du dossier lui-même).\n\n## Ce qu'elle fait\n\n1. Résume en une ou deux lignes ce qui vient d'être fait : quoi, pour quel usage, avec un renvoi au fichier produit s'il y en a un.\n2. Insère cette entrée **en tête** de `JOURNAL.md` (la plus récente en haut, juste sous le texte d'introduction du fichier), sous un titre `## <date>` au format `AAAA-MM-JJ` (à demander si elle n'est pas connue, jamais inventée).\n3. Ne réécrit jamais les entrées existantes.\n\n## Règle\n\nUne ligne dense vaut mieux qu'un paragraphe. Le journal sert à retrouver le fil plus tard, pas à tout raconter.\n\nNe s'active jamais de sa propre initiative, ni en fin de séance, ni après une production : uniquement sur demande explicite formulée dans le message de l'utilisateur. Une demande de clôture adressée à la skill `wrapup`, si elle est intégrée, en est une.\n\n## Liaison avec les autres skills\n\nAu terme de son travail, une skill de production (`conception_numerique` pour un projet préparé, `propose_sequence` pour une séquence, si elle est intégrée) *suggère* d'en garder une trace ici, elle ne déclenche jamais `journaling` elle-même. Les skills restent indépendantes (`journaling` fonctionne seule, sur n'importe quelle production), mais s'enchaînent naturellement dans ce dossier si l'utilisateur suit la suggestion.\n"
+ },
+ "propose_formation": {
+  "propose_formation/SKILL.md": "---\nname: propose_formation\ndescription: \"Propose trois pistes d'une formation (deux heures par défaut) sur un sujet, à partir des seules fiches de 3.connaissances/, de qui je suis (IDENTITE.md) et de comment je veux qu'on m'aide (PERSONA.md). Je choisis sur quoi les pistes diffèrent, puis une piste, et elle en écrit l'ébauche dans 5.productions/formations/. Se déclenche sur « propose-moi une formation sur... », « des pistes de formation pour... », « utilise la skill propose_formation », ou /propose_formation [sujet].\"\n---\n\n# Propose une formation\n\nSkill minimale, sans dépendance externe : elle ne lit que les fichiers déjà présents dans ce dossier (`AGENTS.md`, `IDENTITE.md`, `PERSONA.md`, les fiches de `3.connaissances/`) et son propre gabarit de sortie (`references/gabarit_formation.md`).\n\n## Installation\n\nÀ son arrivée, une seule fois : si `5.productions/formations/AGENTS.md` n'existe pas, le créer avec ce contenu, sans rien écraser (créer `5.productions/` s'il manque) :\n\n```markdown\n# 5.productions/formations\n\nLes formations que je conçois, une ébauche par fichier, écrites par la skill `propose_formation`.\n```\n\n## Ce qu'elle fait\n\n1. **Lit qui je suis.** `IDENTITE.md` (section « Formateur » : thèmes, publics, structure ; « Une contrainte réelle de mon travail » ; « Une méthode pédagogique que j'aime utiliser ») et `PERSONA.md`. Une section restée à `(à compléter)` ou `(non précisé)` ne compte pas.\n2. **Rassemble la matière.** Les fiches de `3.connaissances/` (`notes/` et `bibliotheque/`) qui portent sur le sujet, et elles seules : ni recherche sur le web, ni connaissances propres de l'IA. Si elles ne suffisent pas à remplir la durée, elle le dit, nomme ce qui manque, et propose d'écrire d'abord une fiche avec `exploration_perso` ou `fiche`, sans bloquer si je préfère continuer.\n3. **Me demande sur quoi les pistes doivent différer.** Une seule question, avec ce menu, chaque axe expliqué en une ligne :\n   - **la porte d'entrée** : par le problème, par le geste, par la comparaison, par une histoire ;\n   - **le format** : atelier pratique, exposé suivi d'exercices, formation hybride (à distance puis en présence) ;\n   - **le public** : débutants, publics déjà équipés, sceptiques ;\n   - **la méthode pédagogique** : trois méthodes différentes ;\n   - **« choisis pour moi »** : elle prend l'axe qui donne les pistes les plus contrastées pour ces fiches, et dit lequel.\n\n   Une réponse libre vaut aussi. Si `IDENTITE.md` note une méthode, toutes les pistes la suivent, sauf si je choisis l'axe de la méthode.\n4. **Propose trois pistes**, contrastées sur l'axe choisi. Pour chacune, en quelques lignes :\n   - un titre et son idée directrice, en une phrase ;\n   - le déroulé en trois ou quatre temps, avec leurs durées, qui tiennent la durée demandée (deux heures par défaut) et la contrainte réelle notée dans `IDENTITE.md` ;\n   - les fiches qui la portent (leurs chemins) ;\n   - ce qui manque dans les fiches pour la mener ;\n   - ce qu'elle sacrifie par rapport aux deux autres.\n5. **Attend mon choix.** Une piste ; une combinaison, en disant ce qu'elle prend à chacune ; ou tout refuser, et alors trois nouvelles pistes, sur le même axe ou un autre, sans redonner les mêmes.\n6. **Écrit l'ébauche** de la piste retenue dans `5.productions/formations/formation_<slug>.md`, au format de `references/gabarit_formation.md`, sans écraser un fichier existant sans le dire. Le `<slug>` reprend le sujet en minuscules, sans accents, mots séparés par des underscores. Ce qui ne vient pas des fiches est marqué « (hors fiches) » à l'endroit même, et relevé dans la section prévue du gabarit.\n7. Termine en suggérant : « pour garder une trace, dis-moi \"note ça dans mon journal\" ».\n\n## Règles\n\n- **Trois pistes, pas une.** Au contraire de `propose_sequence`, qui n'en propose qu'une : une formation se conçoit pour d'autres, et l'angle est une décision de formateur. Une proposition unique se corrige, puis s'accepte ; trois pistes côte à côte obligent à savoir ce qu'on veut. Trois, pas plus : au-delà, choisir devient un travail en soi.\n- **Des pistes vraiment différentes.** Elles s'opposent sur l'axe choisi. Deux pistes qui ne diffèrent que par un détail (un quiz en plus, un titre) n'en font qu'une.\n- **Les fiches, rien que les fiches.** Tout apport extérieur est signalé, jamais glissé en silence : c'est ce qui me permet ensuite de confronter l'ébauche à mes fiches.\n",
+  "propose_formation/references/gabarit_formation.md": "# Gabarit de sortie d'une formation\n\nÉbauche d'une formation, version allégée d'une fiche de formation : de quoi la relire contre ses fiches et la développer ensuite, pas un dossier complet.\n\n## Structure à suivre\n\n# Formation : <titre>\n\n**Durée totale :** <X min>\n**Public :** <qui, d'après IDENTITE.md ou ma demande>\n**Piste retenue :** <l'axe choisi, la piste ou la combinaison retenue>\n\n## Objectif de la formation\n\n<une phrase : ce que les participants savent faire à la fin, pas juste ce qui est couvert>\n\n## Temps 1 : <titre>\n\n**Durée :** <X min>\n**Objectif :** <phrase>\n\n**Déroulé :**\n1. <étape>\n2. <étape>\n3. <étape>\n\n**Appui :** <les fiches de 3.connaissances/ qui portent ce temps, par leur chemin>\n\n## Temps 2 : <titre>\n\n(même structure, trois ou quatre temps en tout)\n\n## Ce qui ne vient pas des fiches\n\n<chaque apport marqué « (hors fiches) » dans le déroulé, en une ligne chacun ; ou « rien »>\n\n## Pourquoi cette formation pour ce public\n\n<une phrase ancrée sur IDENTITE.md, pas un argument générique>\n"
  },
  "propose_sequence": {
   "propose_sequence/SKILL.md": "---\nname: propose_sequence\ndescription: \"Propose une courte séquence pédagogique (2 à 4 activités liées par une progression) sur un sujet donné, à partir de qui je suis (IDENTITE.md), de comment je veux qu'on m'aide (PERSONA.md) et de la méthode que je pratique (section de IDENTITE.md). Se déclenche sur « propose-moi une séquence sur... », « idée de séquence pour... », ou /propose_sequence [sujet].\"\n---\n\n# Propose une séquence\n\nSkill minimale, sans dépendance externe : elle ne lit que les fichiers déjà présents dans ce dossier (`AGENTS.md`, `IDENTITE.md`, `PERSONA.md`) et son propre gabarit de sortie (`references/gabarit_sequence.md`).\n\n## Ce qu'elle fait\n\n1. Lit `IDENTITE.md` et `PERSONA.md`, à la racine, pour connaître le public et la manière d'aider attendue.\n2. Si la section « Une méthode pédagogique que j'aime utiliser » d'`IDENTITE.md` est remplie, ancre la séquence proposée sur cette méthode plutôt que d'en inventer une neutre. Une section restée à `(à compléter)` ou `(non précisé)` ne compte pas.\n3. Propose UNE séquence sur le sujet donné, au format de `references/gabarit_sequence.md` : un objectif de séquence, puis 2 à 4 activités liées par une progression, chacune avec son propre objectif, un déroulé en 2-3 étapes et une durée réaliste qui tient compte de la contrainte de classe notée dans `IDENTITE.md`.\n4. Justifie en une phrase pourquoi cette progression convient à CE public précis, pas à un public générique, et en une autre pourquoi chaque activité prépare la suivante.\n5. Demande : « je la note dans un fichier ? ». Si oui, écrit `5.productions/cours/sequence_<slug>.md` au format du gabarit, sans écraser un fichier existant sans le dire. Le `<slug>` reprend le sujet en minuscules, sans accents, mots séparés par des underscores.\n6. Termine en suggérant : « pour garder une trace, dis-moi \"note ça dans mon journal\" ».\n\n## Règle\n\nUne séquence à la fois, jamais une liste. Le choix se discute, il ne se collectionne pas.\n",
