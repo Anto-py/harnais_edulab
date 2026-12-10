@@ -1697,7 +1697,7 @@ window.MONTAGE = [
     "texte": [
      "Un harnais rend l'agent plus efficace dans bien des domaines, et <mark class=\"these\">tout particulièrement en vibe coding</mark>, quand on décrit un outil à l'agent et qu'il en écrit le code. J'ai choisi dans le mien quelques exemples emblématiques, pour vous montrer ce qu'il permet et vous donner des idées."
     ],
-    "ecran": "Cinq cases vides, en pointillé, l'une sous l'autre."
+    "ecran": "Six cases vides, en pointillé, l'une sous l'autre."
    },
    {
     "id": "27.2",
@@ -1733,6 +1733,13 @@ window.MONTAGE = [
      "<strong>Mon propre Notion, que l'agent lit et écrit.</strong> En vibe coding, j'ai construit ma propre version de Notion, hébergée sur mon serveur, et j'y ai importé toutes mes pages. Mon harnais y est relié : l'agent y cherche, y lit et y écrit. Une idée notée sur mon téléphone rejoint le harnais ; un fichier du harnais devient une page que je peux partager. Rien ne se publie sans mon accord."
     ],
     "ecran": "La cinquième case s'allume, en jaune : une page et une flèche dans chaque sens vers l'invite de l'agent, « mon propre Notion », et dessous « l'agent y lit et y écrit »."
+   },
+   {
+    "id": "27.7",
+    "texte": [
+     "<strong>Deux applications qui se parlent.</strong> Pour comprendre et vérifier le code que l'agent écrit, j'ai construit code_academie, une application qui m'apprend Python par petits exercices, sur le téléphone comme sur l'ordinateur. J'avais déjà FlashWiki, une application de cartes de révision espacée que le harnais alimente. Pour accueillir la nouvelle venue, FlashWiki a évolué : elle accepte désormais plusieurs paquets de cartes. Chaque leçon terminée dans code_academie y envoie ses cartes, et je les révise ensuite au fil des jours. <mark class=\"these\">Une application n'est jamais finie : elle grandit et apprend à parler aux autres.</mark>"
+    ],
+    "ecran": "La sixième case s'allume, en jaune : une fenêtre de code d'où part une flèche orange vers une pile de cartes, « deux apps qui se parlent », et dessous « chaque leçon envoie ses cartes »."
    }
   ]
  },
