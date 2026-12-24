@@ -1146,7 +1146,7 @@ window.MONTAGE = [
    {
     "id": "16.8",
     "texte": [
-     "Rien de cela ne se fait aujourd'hui. C'est pour après. Pour ajouter ces MCP ou créer vous-même d'autres outils en Python, il suffira de demander à votre agent comment faire. Il sait très bien faire cela et il vous guidera.",
+     "Les branchements MCP ne se font pas aujourd'hui : c'est pour après. Pour ajouter ces MCP ou créer vous-même d'autres outils en Python, il suffira de demander à votre agent comment faire. Il sait très bien faire cela et il vous guidera.",
      "Ces deux sortes d'outils ne voyagent pas de la même façon. Un programme Python vit dans votre dossier : un autre agent <mark class=\"these\">le lancera tel quel</mark>, pourvu que uv soit installé. Un MCP se déclare dans les réglages de chaque agent : en changeant d'agent, il faudra <mark class=\"these\">le rebrancher</mark>."
     ],
     "ecran": "Les deux branches et ce qu'elles portent pâlissent. L'étiquette `mon_harnais/` reste nette. Au bas de la scène, la mention orange « après l'atelier »."
@@ -1515,7 +1515,7 @@ window.MONTAGE = [
    {
     "id": "24.2",
     "texte": [
-     "<mark class=\"these\">Le premier sert à installer les six autres</mark>. C'est un gestionnaire de paquets : un programme qui en télécharge d'autres depuis un catalogue tenu à jour, ce qui vous évite de chercher un installeur de site en site. Il s'appelle Homebrew sur Mac, Scoop sur Windows. Sur Mac :",
+     "<mark class=\"these\">Le premier sert à installer les cinq suivants</mark> (le dernier, Whisper, passe par uv). C'est un gestionnaire de paquets : un programme qui en télécharge d'autres depuis un catalogue tenu à jour, ce qui vous évite de chercher un installeur de site en site. Il s'appelle Homebrew sur Mac, Scoop sur Windows. Sur Mac :",
      {
       "code": "/bin/bash -c \"$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)\""
      },
