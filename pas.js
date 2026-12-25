@@ -1860,7 +1860,7 @@ window.FIN = [
  {
   "titre": "Mentions",
   "texte": [
-   "Made by <a href=\"https://www.linkedin.com/in/antonin-bareau/\">Antonin Bareau</a> avec l’aide essentielle d’un ou plusieurs LLM",
+   "Made by <a href=\"https://antoninbareau.eu\">Antonin Bareau</a> avec l’aide essentielle d’un ou plusieurs LLM",
    "<a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\">Licence creative common : CC-by-nc-sa</a>"
   ],
   "liens": []
