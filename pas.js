@@ -1698,7 +1698,7 @@ window.MONTAGE = [
     "texte": [
      "Un harnais rend l'agent plus efficace dans bien des domaines, et <mark class=\"these\">tout particulièrement en vibe coding</mark>, quand on décrit un outil à l'agent et qu'il en écrit le code. J'ai choisi dans le mien quelques exemples emblématiques, pour vous montrer ce qu'il permet et vous donner des idées."
     ],
-    "ecran": "Six cases vides, en pointillé, l'une sous l'autre."
+    "ecran": "Sept cases vides, en pointillé, l'une sous l'autre."
    },
    {
     "id": "27.2",
@@ -1741,6 +1741,13 @@ window.MONTAGE = [
      "<strong>Deux applications qui se parlent.</strong> Pour comprendre et vérifier le code que l'agent écrit, j'ai construit code_academie, une application qui m'apprend Python par petits exercices, sur le téléphone comme sur l'ordinateur. J'avais déjà FlashWiki, une application de cartes de révision espacée que le harnais alimente. Pour accueillir la nouvelle venue, FlashWiki a évolué : elle accepte désormais plusieurs paquets de cartes. Chaque leçon terminée dans code_academie y envoie ses cartes, et je les révise ensuite au fil des jours. <mark class=\"these\">Une application n'est jamais finie : elle grandit et apprend à parler aux autres.</mark>"
     ],
     "ecran": "La sixième case s'allume, en jaune : une fenêtre de code d'où part une flèche orange vers une pile de cartes, « deux apps qui se parlent », et dessous « chaque leçon envoie ses cartes »."
+   },
+   {
+    "id": "27.8",
+    "texte": [
+     "<strong>Aiguilleur, un dépôt public.</strong> Toujours avec le harnais, j'ai construit une extension pour VSCodium qui aiguille chaque demande vers l'IA la plus adaptée, Claude, Codex, Antigravity ou Ollama, selon sa difficulté et le quota qu'il reste. Le code et les versions sont publics : <a href=\"https://github.com/Anto-py/aiguilleur\">le dépôt GitHub</a>. <mark class=\"these\">Le harnais a fini par produire l'outil qui choisit quelle IA y travaille.</mark>"
+    ],
+    "ecran": "La septième case s'allume, en jaune : une voie qui se divise en deux, « Aiguilleur », et dessous « l'extension qui aiguille entre les IA ». Les sept cases sont allumées."
    }
   ]
  },
